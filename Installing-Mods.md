@@ -18,9 +18,6 @@ or manually copy mods to `[ModManager]\Games\[GameName]\Mods`
 * Try to uninstall a mod via the mod manager. You should get an error message about a PAK file being different.
 * Turn on the `force uninstall` option at the top of the manage mods menu.
 * Click on `uninstall all mods`.
-> This shouldn't be necessary, but just as a precaution, I suggest right-clicking the game in Steam and selecting `Verify file integrity`.
-\
-> Click on `Re-read Game Archives` in the `manage mods` menu in the mod manager.
 
 > [!note]
 > Some mods may not be compatible with a new version of a game.
