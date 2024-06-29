@@ -2,7 +2,7 @@
 
 ### Table of Contents:
 > 1. [Installing Mods](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Installing-Mods)
-> 1. [Extracting Game Files]()
+> 1. [Extracting Game Files]
 ***
 
 ### Tools:
