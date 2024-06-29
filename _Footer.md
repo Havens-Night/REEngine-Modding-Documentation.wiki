@@ -1,0 +1,1 @@
+If you want to contribute or need support join the [Modding Haven Discord](https://discord.gg/modding-haven-718224210270617702)
