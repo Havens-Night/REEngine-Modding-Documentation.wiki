@@ -6,7 +6,6 @@
 To easily do this, right-click the game in Steam and choose `Verify file integrity`.
 * Run the mod manager once and choose the game you want to install mods for.
 * You can drag'n'drop mods in `RAR`, `7Zip`, or `ZIP` format onto the mod manager window while it's running to copy them to the mod manager 
-\
 or manually copy mods to `[ModManager]\Games\[GameName]\Mods`
 * Click on mods in the mod list to install them. Click again to uninstall.
 
