@@ -7,7 +7,7 @@ The texture names reflect this i.e.: `ALBM` means `AlbedoMetallic` where the alb
 
 You can find 2 different set of textures for most models, the ones next to the `.mesh` are the low-resolution textures usually not larger than 1024x1024. The high-resolution textures can be found in the `streaming` folder.
 > Low-Res: `re_chunk_000\natives\STM\_Chainsaw\Character\wp\wp40\wp4000\00\wp4000_00_laser_albd.tex.143221013`
-\
+
 > Hi-Res: `re_chunk_000\natives\STM\Streaming\_Chainsaw\Character\wp\wp40\wp4000\00\wp4000_00_laser_albd.tex.143221013`
 
 Replacing the low-resolution texture with the high-resoultion texture will force the game to always load the hi-res file.
