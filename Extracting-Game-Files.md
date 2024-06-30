@@ -1,22 +1,26 @@
 ## About RE Engine archives:
 RE Engine files are stored in `.pak` archives that can be found in the root folder of a game. 
-> `F:\SteamLibrary\steamapps\common\RESIDENT EVIL 4  BIOHAZARD RE4\re_chunk_000.pak`
+\
+`F:\SteamLibrary\steamapps\common\RESIDENT EVIL 4  BIOHAZARD RE4\re_chunk_000.pak`
 
 Whenever an RE Engine game gets patched a new `.pak` archive is added to the root folder.
-> `F:\SteamLibrary\steamapps\common\RESIDENT EVIL 4  BIOHAZARD RE4\re_chunk_000.pak.patch_001.pak`
+\
+`F:\SteamLibrary\steamapps\common\RESIDENT EVIL 4  BIOHAZARD RE4\re_chunk_000.pak.patch_001.pak`
 
 > [!warning] 
 Patch archives always have the most up to date version of a file, and it is required that you use those files otherwise you will get a black screen when trying to boot up a game.
 
 DLC archives are stored in the `dlc` folder.
-> `F:\SteamLibrary\steamapps\common\RESIDENT EVIL 4  BIOHAZARD RE4\dlc\re_dlc_stm_2109300.pak`
+\
+`F:\SteamLibrary\steamapps\common\RESIDENT EVIL 4  BIOHAZARD RE4\dlc\re_dlc_stm_2109300.pak`
 
 ## Extracting game files with RETool:
 To dump the files from an archive you will RETool and the corresponding file list. 
 
 - Download the latest version of [RETool](https://www.fluffyquack.com/tools/REtool.rar) from Fluffy's website.
 - Download the file list for the game you want to unpack from Ekey's "REE.PAK.Tool" [GitHub Repository](https://github.com/Ekey/REE.PAK.Tool).
-> Download via `Code > Download ZIP`, list files can be found in the `Projects` folder.
+\
+Download via `Code > Download ZIP`, list files can be found in the `Projects` folder.
 <img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/RETool/ree-retool-03.png">
 
 - Extract `RETool.rar` anywhere on your PC.
