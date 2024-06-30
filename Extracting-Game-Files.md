@@ -15,7 +15,7 @@ DLC archives are stored in the `dlc` folder.
 To dump the files from an archive you will RETool and the corresponding file list. 
 
 - Download the latest version of [RETool](https://www.fluffyquack.com/tools/REtool.rar) from Fluffy's website.
-- Download the file list for the game you want to unpack from Ekey's "REE.PAK.Tool" [Github Repository](https://github.com/Ekey/REE.PAK.Tool).
+- Download the file list for the game you want to unpack from Ekey's "REE.PAK.Tool" [GitHub Repository](https://github.com/Ekey/REE.PAK.Tool).
 > Download via `Code > Download ZIP`, list files can be found in the `Projects` folder.
 <img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/RETool/ree-retool-03.png">
 
