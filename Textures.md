@@ -1,0 +1,39 @@
+## About RE Engine textures:
+
+Similar to most modern game engines, RE Engine uses PBR textures. Shaders and materials are usually setup to use channel packed textures.
+This means that different types of textures can be stored on the Red, Green, Blue and Alpha channels. 
+
+The texture names reflect this i.e.: `ALBM` means `AlbedoMetallic` where the albedo texture is using the Red, Green and Blue channels and the metallic map is stored on the Alpha channel.
+
+You can find 2 different set of textures for most models, the ones next to the `.mesh` are the low-resolution textures usually not larger than 1024x1024. The high-resolution textures can be found in the `streaming` folder.
+> Low-Res: `re_chunk_000\natives\STM\_Chainsaw\Character\wp\wp40\wp4000\00\wp4000_00_laser_albd.tex.143221013`
+\
+> Hi-Res: `re_chunk_000\natives\STM\Streaming\_Chainsaw\Character\wp\wp40\wp4000\00\wp4000_00_laser_albd.tex.143221013`
+
+Replacing the low-resolution texture with the high-resoultion texture will force the game to always load the hi-res file.
+This makes packing mod easier, because you don't have to include the streaming folder in your mods. However, in some of the newer RE Engine games forcing 4K (4096x4096) or god forbid 8K (8192x8192) textures can impact performance.
+
+## Viewing and exporting textures with Noesis:
+
+After [extracting the game files](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Extracting-Game-Files) you can preview, export and convert `.tex` using Noesis.
+\
+To do so follow these steps:
+
+* Download and extract [Noesis](https://www.richwhitehouse.com/index.php?content=inc_projects.php&showproject=91)
+* Download and install [RE-MESH-Noesis-Plugin](https://github.com/alphazolam/fmt_RE_MESH-Noesis-Plugin)
+\
+Install instructions can be found on the plugin's GitHub page. 
+
+* Opening a `.tex` file with Noesis will automatically load it, once the plugin is installed.
+> [!tip]
+> To toggle the Alpha channel's blend mode, click on the highlighted icon on the texture preview tab:
+<img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Noesis-Tex/ree-noesis-tex-01.png">
+
+***
+* You can export textures by right-clicking on the texture and selecting `Export` or alternatively `File > Export`
+<img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Noesis-Tex/ree-noesis-tex-02.png">
+
+* In the 'Export Media" popup window you can choose the format you want under the 'Main output type' dropdown menu.
+\
+TGA or DDS are the recommended formats, because most other formats won't preserve the Alpha Channel correctly.
+ <img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Noesis-Tex/ree-noesis-tex-03.png">
