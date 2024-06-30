@@ -1,5 +1,5 @@
 ## About RE Engine archives:
-RE Engine files are stored in `.pak` archives that can be found in the root folder of a game. 
+RE Engine files are stored in .pak archives, these can be found in the root folder of a game.
 \
 `F:\SteamLibrary\steamapps\common\RESIDENT EVIL 4  BIOHAZARD RE4\re_chunk_000.pak`
 
