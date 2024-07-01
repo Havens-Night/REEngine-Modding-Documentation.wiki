@@ -6,9 +6,13 @@ This means that different types of textures can be stored on the Red, Green, Blu
 The texture names reflect this i.e.: `ALBM` means `AlbedoMetallic` where the albedo texture is using the Red, Green and Blue channels and the metallic map is stored on the Alpha channel.
 
 You can find 2 different set of textures for most models, the ones next to the `.mesh` are the low-resolution textures usually not larger than 1024x1024. The high-resolution textures can be found in the `streaming` folder.
-> Low-Res: `re_chunk_000\natives\STM\_Chainsaw\Character\wp\wp40\wp4000\00\wp4000_00_laser_albd.tex.143221013`
+> Low-Res: 
+\
+`re_chunk_000\natives\STM\_Chainsaw\Character\wp\wp40\wp4000\00\wp4000_00_laser_albd.tex.143221013`
 
-> Hi-Res: `re_chunk_000\natives\STM\Streaming\_Chainsaw\Character\wp\wp40\wp4000\00\wp4000_00_laser_albd.tex.143221013`
+> Hi-Res: 
+\
+`re_chunk_000\natives\STM\Streaming\_Chainsaw\Character\wp\wp40\wp4000\00\wp4000_00_laser_albd.tex.143221013`
 
 Replacing the low-resolution texture with the high-resoultion texture will force the game to always load the hi-res file.
 This makes packing mod easier, because you don't have to include the streaming folder in your mods. However, in some of the newer RE Engine games forcing 4K (4096x4096) or god forbid 8K (8192x8192) textures can impact performance.
