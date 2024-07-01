@@ -13,6 +13,7 @@
 | RETool | Tool to extract PAK archives and convert textures to/from DDS | [Website](https://www.fluffyquack.com/) |
 | REE.PAK.Tool | Another tool to extract/repack PAK archives, and file lists for games | [GitHub](https://github.com/Ekey/REE.PAK.Tool) |
 | REFramework | Scripting platform, modding tool, developer tools for RE Engine games | [GitHub](https://github.com/praydog/REFramework) / [Documentation](https://cursey.github.io/reframework-book/) |
+| RE_MESH-Noesis-Plugin | A plugin for Rich Whitehouse's Noesis to import and export RE Engine Meshes and Textures | [GitHub](https://github.com/alphazolam/fmt_RE_MESH-Noesis-Plugin)
 | RE_RSZ | 010 Editor Binary Template for editing RE Engine game files  | [GitHub](https://github.com/alphazolam/RE_RSZ)
 | RE Mesh Editor | Blender addon for importing and exporting RE Engine mesh and mdf2 files natively in Blender. No Noesis required | [GitHub](https://github.com/NSACloud/RE-Mesh-Editor)
 | RE Chain Editor | Blender addon for creating and editing RE Engine physics bone (chain) files | [GitHub](https://github.com/NSACloud/RE-Chain-Editor)
