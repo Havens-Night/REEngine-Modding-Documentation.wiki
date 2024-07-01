@@ -47,7 +47,7 @@ Here you can find a list of what each abbreviation stands for. Textures are goin
 If only 2 textures are shown assume that the first texture takes up the Red, Green and Blue channels and the second texture goes on the Alpha channel unless stated otherwise.
 
 ### ALBM - AlbedoMetallic
-> Albdeo is sometimes called Base Color. Metallic or Metalness is a black and white mask texture where white is metallic.
+> Albedo is sometimes called Base Color. Metallic or Metalness is a black and white mask texture where white is metallic.
 <img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/ree-textures-albm.png">
 
 ### NRMR - NormalRoughness
