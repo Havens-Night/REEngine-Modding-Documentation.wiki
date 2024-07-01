@@ -21,7 +21,7 @@ To dump the files from an archive you will RETool and the corresponding file lis
 - Download the file list for the game you want to unpack from Ekey's "REE.PAK.Tool" [GitHub Repository](https://github.com/Ekey/REE.PAK.Tool).
 \
 Download via `Code > Download ZIP`, list files can be found in the `Projects` folder.
-<img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/RETool/ree-retool-03.png">
+<img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/RETool/ree-retool-03.png" width="600" height="350">
 
 - Extract `RETool.rar` anywhere on your PC.
 - Copy the `.list` file in the RETool folder, now your RETool folder should look something like this:
@@ -36,7 +36,7 @@ Download via `Code > Download ZIP`, list files can be found in the `Projects` fo
 - Drag and drop the `.pak` archive from the game's folder onto `extract-pak.bat`
 - Depending on the size of the archive and your HDD/SSD speed this process might take a while.
 - Once the tool is done extracting you should see something like this:
-<img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/RETool/ree-retool-04.png">
+<img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/RETool/ree-retool-04.png" width="800" height="400">
 
 - The dumped files can be found in your RETool folder:
 <img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/RETool/ree-retool-05.png">
