@@ -66,6 +66,14 @@ If only 2 textures are shown assume that the first texture takes up the Red, Gre
 
 ### NRMR - NormalRoughness
 > The normal map's format is DirectX.
+\
+> R = Normal X
+\
+> G = Normal Y
+\
+> B = N/A
+\
+> A = Roughness
 <img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/ree-textures-nrmr.png">
 
 ### NRRC - NormalRoughnessCavity
