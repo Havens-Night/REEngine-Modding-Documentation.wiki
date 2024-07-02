@@ -55,4 +55,5 @@ If only 2 textures are shown assume that the first texture takes up the Red, Gre
 <img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/ree-textures-nrmr.png">
 
 ### ATOS - AlphaTranslucentOcclusionSubSurfaceScattering
-[insert atos pic here]
+> ATOS is made up of 4 black and white mask textures. Usually only the Blue channel is used, which is for Ambient Occlusion.
+<img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/ree-textures-atos.png">
