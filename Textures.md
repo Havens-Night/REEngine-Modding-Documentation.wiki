@@ -71,11 +71,23 @@ If only 2 textures are shown assume that the first texture takes up the Red, Gre
 ### NRRC - NormalRoughnessCavity
 > Mostly found in newer RE Engine titles and the first type of texture that doesn't follow the channel naming scheme.
 \
-> Red = Roughness, Green = Normal Y, Blue = Cavity, Alpha = Normal X
+> R = Roughness
+\
+> G = Normal Y
+\
+> B = Cavity
+\
+> A = Normal X
 <img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/ree-textures-nrrc.png">
 
 ### NRRT - NormalRoughnessTranslucent 
 > Same as NRRC but instead of a cavity map on the blue channel it stores a translucency mask texture.
 \
-> Red = Roughness, Green = Normal Y, Blue = Translucency, Alpha = Normal X
+> R = Roughness
+\
+> G = Normal Y
+\
+> B = Translucency
+\
+> A = Normal X
 <img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/ree-textures-nrrt.png">
