@@ -50,10 +50,20 @@ If only 2 textures are shown assume that the first texture takes up the Red, Gre
 > Albedo is sometimes called Base Color. Metallic or Metalness is a black and white mask texture where white is metallic.
 <img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/ree-textures-albm.png">
 
+### ALBD - AlbedoDielectric
+> Same as ALBM but the Metallic map is inverted, where black is metallic.
+<img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/ree-textures-albd.png">
+
 ### NRMR - NormalRoughness
 > The normal map's format is DirectX.
 <img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/ree-textures-nrmr.png">
 
 ### ATOS - AlphaTranslucentOcclusionSubSurfaceScattering
-> ATOS is made up of 4 black and white mask textures. Usually only the Blue channel is used, which is for Ambient Occlusion.
+> ATOS is made up of 4 black and white mask textures.
+\
+> Often only the Blue channel is used for Ambient Occlusion.
 <img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/ree-textures-atos.png">
+
+### ATOC - AlphaTranslucentOcclusionCavity
+> Same as ATOS but the Alpha channel stores a Cavity map instead of an SSS texture.
+<img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/ree-textures-atoc.png">
