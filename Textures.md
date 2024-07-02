@@ -54,10 +54,6 @@ If only 2 textures are shown assume that the first texture takes up the Red, Gre
 > Same as ALBM but the Metallic map is inverted, where black is metallic.
 <img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/ree-textures-albd.png">
 
-### NRMR - NormalRoughness
-> The normal map's format is DirectX.
-<img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/ree-textures-nrmr.png">
-
 ### ATOS - AlphaTranslucentOcclusionSubSurfaceScattering
 > ATOS is made up of 4 black and white mask textures.
 \
@@ -67,3 +63,19 @@ If only 2 textures are shown assume that the first texture takes up the Red, Gre
 ### ATOC - AlphaTranslucentOcclusionCavity
 > Same as ATOS but the Alpha channel stores a Cavity map instead of an SSS texture.
 <img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/ree-textures-atoc.png">
+
+### NRMR - NormalRoughness
+> The normal map's format is DirectX.
+<img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/ree-textures-nrmr.png">
+
+### NRRC - NormalRoughnessCavity
+> Mostly found in newer RE Engine titles and the first type of texture that doesn't follow the channel naming scheme.
+\
+> Red = Roughness, Green = Normal Y, Blue = Cavity, Alpha = Normal X
+<img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/ree-textures-nrrc.png">
+
+### NRRT - NormalRoughnessTranslucent 
+> Same as NRRC but instead of a cavity map on the blue channel it stores a translucency mask texture.
+\
+> Red = Roughness, Green = Normal Y, Blue = Translucency, Alpha = Normal X
+<img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/ree-textures-nrrt.png">
