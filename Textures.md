@@ -24,9 +24,8 @@ After [extracting the game files](https://github.com/Modding-Haven/REEngine-Modd
 To do so follow these steps:
 
 * Download and extract [Noesis](https://www.richwhitehouse.com/index.php?content=inc_projects.php&showproject=91)
-* Download and install [RE-MESH-Noesis-Plugin](https://github.com/alphazolam/fmt_RE_MESH-Noesis-Plugin)
-\
-Install instructions can be found on the plugin's GitHub page. 
+* Download and extract [RE-MESH-Noesis-Plugin](https://github.com/alphazolam/fmt_RE_MESH-Noesis-Plugin)
+  * Copy the `fmt_RE_MESH.py` file to your `[Noesis Installation Path]/plugins/python]` folder.
 
 * Opening a `.tex` file with Noesis will automatically load it, once the plugin is installed.
 > [!tip]
