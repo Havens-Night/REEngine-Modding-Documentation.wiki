@@ -15,7 +15,7 @@ You can find 2 different set of textures for most models, the ones next to the `
 `re_chunk_000\natives\STM\Streaming\_Chainsaw\Character\wp\wp40\wp4000\00\wp4000_00_laser_albd.tex.143221013`
 
 Replacing the low-resolution texture with the high-resoultion texture will force the game to always load the hi-res file.
-This makes packing mod easier, because you don't have to include the streaming folder in your mods. However, forcing the streaming textures can impact performance.
+This can make packing mods simpler because you don't have to include the streaming folder in your mods. However, forcing the streaming textures can impact performance, so it is **recommended** that you include high- and low-resolution textures in your mods.
 
 ## Viewing and exporting textures with Noesis:
 
