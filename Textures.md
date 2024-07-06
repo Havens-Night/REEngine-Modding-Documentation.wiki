@@ -31,11 +31,11 @@ Install instructions can be found on the plugin's GitHub page.
 * Opening a `.tex` file with Noesis will automatically load it, once the plugin is installed.
 > [!tip]
 > To change the Alpha channel's blend mode, click on the highlighted icon on the texture preview tab:
-<img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Noesis-Tex/ree-noesis-tex-01.png">
+<img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Noesis-Tex/ree-noesis-tex-01.png" height = 120>
 
 ***
 * You can export textures by right-clicking on the texture and selecting `Export` or alternatively `File > Export`
-<img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Noesis-Tex/ree-noesis-tex-02.png">
+<img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Noesis-Tex/ree-noesis-tex-02.png" height = 500>
 
 * In the 'Export Media" popup window you can choose the format you want under the 'Main output type' dropdown menu.
 \
