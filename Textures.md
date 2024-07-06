@@ -113,3 +113,4 @@ If only 2 textures are shown assume that the first texture takes up the Red, Gre
 <img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/ree-textures-nrrt.png">
 
 ***
+[🔼Back to top](#about-re-engine-textures)
