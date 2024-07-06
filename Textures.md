@@ -50,9 +50,13 @@ If only 2 textures are shown assume that the first texture takes up the Red, Gre
 > Albedo is sometimes called Base Color. Metallic or Metalness is a black and white mask texture where white is metallic.
 <img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/ree-textures-albm.png">
 
+***
+
 ### ALBD - AlbedoDielectric
 > Same as ALBM but the Metallic map is inverted, where black is metallic.
 <img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/ree-textures-albd.png">
+
+***
 
 ### ATOS - AlphaTranslucentOcclusionSubSurfaceScattering
 > ATOS is made up of 4 black and white mask textures.
@@ -60,9 +64,13 @@ If only 2 textures are shown assume that the first texture takes up the Red, Gre
 > Often only the Blue channel is used for Ambient Occlusion.
 <img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/ree-textures-atos.png">
 
+***
+
 ### ATOC - AlphaTranslucentOcclusionCavity
 > Same as ATOS but the Alpha channel stores a Cavity map instead of an SSS texture.
 <img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/ree-textures-atoc.png">
+
+***
 
 ### NRMR - NormalRoughness
 > The normal map's format is DirectX. Which means that the Red channel corresponds to the X component of the surface normal vector and the Green channel to the Y component. The Blue channel would hold the Z component of the surface vector but since we are in 2D that is omitted.
@@ -76,6 +84,8 @@ If only 2 textures are shown assume that the first texture takes up the Red, Gre
 > A = Roughness
 <img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/ree-textures-nrmr.png">
 
+***
+
 ### NRRC - NormalRoughnessCavity
 > Mostly found in newer RE Engine titles and the first type of texture that doesn't follow the channel naming scheme.
 \
@@ -88,6 +98,8 @@ If only 2 textures are shown assume that the first texture takes up the Red, Gre
 > A = Normal X
 <img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/ree-textures-nrrc.png">
 
+***
+
 ### NRRT - NormalRoughnessTranslucent 
 > Same as NRRC but instead of a cavity map on the blue channel it stores a translucency mask texture.
 \
@@ -99,3 +111,5 @@ If only 2 textures are shown assume that the first texture takes up the Red, Gre
 \
 > A = Normal X
 <img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/ree-textures-nrrt.png">
+
+***
