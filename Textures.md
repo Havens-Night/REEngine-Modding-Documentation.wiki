@@ -38,7 +38,7 @@ To do so follow these steps:
 * You can export textures by right-clicking on the texture and selecting `Export` or alternatively `File > Export`
 <img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Noesis-Tex/ree-noesis-tex-02.png" height = 500>
 
-* In the 'Export Media" popup window you can choose the format you want under the 'Main output type' dropdown menu.
+* In the 'Export Media' popup window you can choose the format you want under the 'Main output type' dropdown menu.
 \
 TGA or DDS are the recommended formats, because most other formats won't preserve the Alpha Channel correctly.
  <img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Noesis-Tex/ree-noesis-tex-03.png">
