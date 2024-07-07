@@ -47,34 +47,48 @@ TGA or DDS are the recommended formats, because most other formats won't preserv
 Here you can find a list of what each abbreviation stands for. Textures are going to be in channel order from left to right: Red, Green, Blue and Alpha.
 If only 2 textures are shown assume that the first texture takes up the Red, Green and Blue channels and the second texture goes on the Alpha channel unless stated otherwise.
 
+### ALBD - AlbedoDielectric
+> Albedo is sometimes called Base Color. The Dielectric texture is an inverted Metallic map, where black is metallic.
+<img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/ree-textures-albd.png">
+
+***
 ### ALBM - AlbedoMetallic
 > Albedo is sometimes called Base Color. Metallic or Metalness is a black and white mask texture where white is metallic.
 <img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/ree-textures-albm.png">
 
 ***
 
-### ALBD - AlbedoDielectric
-> Same as ALBM but the Metallic map is inverted, where black is metallic.
-<img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/ree-textures-albd.png">
+
+### ATOC - AlphaTranslucentOcclusionCavity
+> Four mask textures where the Alpha channel stores a Cavity map.
+<img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/ree-textures-atoc.png">
+
+***
+
+### ATOD - AlphaTranslucentOcclusionDirtmask
+> Same as ATOS/ATOC but the Alpha channel is used to store a dirt mask.
+\
+> *In the example below the Red and Green channels are unused.
+<img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/ree-textures-atod.png">
 
 ***
 
 ### ATOS - AlphaTranslucentOcclusionSubSurfaceScattering
-> ATOS is made up of 4 black and white mask textures.
+> ATOS is made up of 4 black and white mask textures, where the Alpha channel stores an SSS map.
 \
 > Often only the Blue channel is used for Ambient Occlusion.
 <img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/ree-textures-atos.png">
 
 ***
 
-### ATOC - AlphaTranslucentOcclusionCavity
-> Same as ATOS but the Alpha channel stores a Cavity map instead of an SSS texture.
-<img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/ree-textures-atoc.png">
+### LYMO - LayerMaskOcclusion
+> Three different mask textures and an AO map for the Alpha, most commonly used for environment assets.
+<img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/ree-textures-lymo.png">
 
 ***
 
 ### NRMR - NormalRoughness
-> The normal map's format is DirectX. Which means that the Red channel corresponds to the X component of the surface normal vector and the Green channel to the Y component. The Blue channel would hold the Z component of the surface vector but since we are in 2D that is omitted.
+> The normal map's format is DirectX. Which means that the Red channel corresponds to the X component of the surface normal vector and the Green channel to the Y component. The Blue channel would hold the Z component of the surface vector but since we are in 2D that is omitted and because of that it should be left as white.
 \
 > R = Normal X
 \
@@ -102,7 +116,7 @@ If only 2 textures are shown assume that the first texture takes up the Red, Gre
 ***
 
 ### NRRT - NormalRoughnessTranslucent 
-> Same as NRRC but instead of a cavity map on the blue channel it stores a translucency mask texture.
+> Same as NRRC but instead of a cavity map on the Blue channel it stores a translucency mask texture.
 \
 > R = Roughness
 \
@@ -115,9 +129,15 @@ If only 2 textures are shown assume that the first texture takes up the Red, Gre
 
 ***
 
-### LYMO - LayerMaskOcclusion
-> Three different mask textures and an AO map for the alpha, most commonly used for environment assets.
-<img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/ree-textures-lymo.png">
+### MSK - Mask
+> Black and white mask textures, you can find different variants like `MSK2` and `MSK4` but they are essentially the same.
+<img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/ree-textures-msk.png">
+
+***
+
+### VECM - VectorMask
+> One of the rarest texture types in RE Engine games, where the RGB channels are used to store vector directions and the Alpha channel is used as mask.
+<img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/ree-textures-vecm.png">
 
 ***
 <kbd> <br> [Back to Top](#about-re-engine-textures) <br> </kbd>
