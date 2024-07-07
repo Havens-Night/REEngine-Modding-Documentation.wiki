@@ -129,12 +129,6 @@ If only 2 textures are shown assume that the first texture takes up the Red, Gre
 
 ***
 
-### MSK - Mask
-> Black and white mask textures, you can find different variants like `MSK2` and `MSK4` but they are essentially the same.
-<img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/ree-textures-msk.png">
-
-***
-
 ### VECM - VectorMask
 > One of the rarest texture types in RE Engine games, where the RGB channels are used to store vector directions and the Alpha channel is used as mask.
 <img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/ree-textures-vecm.png">
