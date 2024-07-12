@@ -123,19 +123,20 @@ If only 2 textures are shown assume that the first texture takes up the Red, Gre
 ### NRMR - NormalRoughness
 > The normal map's format is DirectX. Which means that the Red channel corresponds to the X component of the surface normal vector and the Green channel to the Y component. The Blue channel would hold the Z component of the surface vector but since we are in 2D that is omitted and because of that it should be left as white.
 
+<img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/ree-textures-nrmr.png">
+
 | Channel  | Texture |
 | ------------- | ------------- |
 | Red  | Normal X  |
 | Green  | Normal Y  |
 | Blue | N/A |
 | Alpha | Roughness |
-
-<img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/ree-textures-nrmr.png">
-
 ***
 
 ### NRRC - NormalRoughnessCavity
 > Mostly found in newer RE Engine titles and the first type of texture that doesn't follow the channel naming scheme.
+
+<img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/ree-textures-nrrc.png">
 
 | Channel  | Texture |
 | ------------- | ------------- |
@@ -143,12 +144,13 @@ If only 2 textures are shown assume that the first texture takes up the Red, Gre
 | Green  | Normal Y  |
 | Blue | Cavity |
 | Alpha | Normal X |
-<img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/ree-textures-nrrc.png">
 
 ***
 
 ### NRRT - NormalRoughnessTranslucent 
 > Same as NRRC but instead of a cavity map on the Blue channel it stores a translucency mask texture.
+
+<img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/ree-textures-nrrt.png">
 
 | Channel  | Texture |
 | ------------- | ------------- |
@@ -156,7 +158,6 @@ If only 2 textures are shown assume that the first texture takes up the Red, Gre
 | Green  | Normal Y  |
 | Blue | Translucency |
 | Alpha | Normal X |
-<img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/ree-textures-nrrt.png">
 
 ***
 
