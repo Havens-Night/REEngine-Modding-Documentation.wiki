@@ -8,7 +8,14 @@
 * ### [Converting TGA/DDS to TEX](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Textures#converting-tga-or-dds-to-tex)
   * ### DDS
   * ### [TGA](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Textures/#tga-to-tex)
-* ### [Types](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Textures#texture-types)
+
+<details>
+<summary>
+
+## [Types](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Textures#texture-types)
+
+</summary>
+
   * ### [ALBD](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Textures#albd---albedodielectric)
   * ### [ALBM](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Textures#albm---albedometallic)
   * ### [ATOC](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Textures#atoc---alphatranslucentocclusioncavity)
@@ -19,3 +26,5 @@
   * ### [NRRC](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Textures#nrrc---normalroughnesscavity)
   * ### [NRRT](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Textures#nrrt---normalroughnesstranslucent)
   * ### [VECM](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Textures#vecm---vectormask)
+
+</details>
