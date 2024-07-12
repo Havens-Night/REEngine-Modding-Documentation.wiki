@@ -43,7 +43,6 @@ To do so follow these steps:
 TGA or DDS are the recommended formats, because most other formats won't preserve the Alpha Channel correctly.
  <img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Noesis-Tex/ree-noesis-tex-03.png">
 
-
 ## Converting TGA or DDS to TEX:
 ### Overview:
 To properly edit and export RE Engine textures it is highly recommended to use Photoshop, because of the channel packed nature of the textures and some plugins that will make editing textures easier. The following part will assume that you somewhat know your way around Photoshop and have a basic understanding of how textures work.
@@ -55,7 +54,9 @@ On the other hand DDS is a lossy format, and you'll need either the [Intel Textu
 > Also worth mentioning that in some rare cases, using TGA can cause some strange artifacting, this is more of an issue created by Noesis' BC7 encoder than the TGA format. This is how the artifacting looks like in-game:
 <img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/Photoshop/ree-textures-ps-ddsvstga.png">
 
-### TGA
+***
+
+### TGA to TEX
 TGA files are natively supported by Photoshop which makes the process a bit easier. 
 * To import a TGA file just go to `File > Open` and select the file you wish to edit.
 <img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/Photoshop/ree-textures-ps-01.png">
