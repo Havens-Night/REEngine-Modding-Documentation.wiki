@@ -48,7 +48,7 @@ TGA or DDS are the recommended formats, because most other formats won't preserv
 To properly edit and export RE Engine textures it is highly recommended to use Photoshop, because of the channel packed nature of the textures and some plugins that will make editing textures easier. The following part will assume that you somewhat know your way around Photoshop and have a basic understanding of how textures work.
 
 TGA is a lossless format and is overall a more consistent format to work with, the only downside is that TGA files are much larger than DDS files.
-On the other hand DDS is a lossy format, and you'll need either the [Intel Texture Works Plugin](https://www.intel.com/content/www/us/en/developer/articles/tool/intel-texture-works-plugin.html) or [Nvidia Texture Tools](https://developer.nvidia.com/texture-tools-exporter) to import and export a DDS file from Photoshop.
+On the other hand DDS is a lossy format, and you'll need either the [Intel Texture Works Plugin](https://www.intel.com/content/www/us/en/developer/articles/tool/intel-texture-works-plugin.html) or [Nvidia Texture Tools](https://developer.nvidia.com/texture-tools-exporter) to work with DDS files in Photoshop.
 
 > [!note]
 > Also worth mentioning that in some rare cases, using TGA can cause some strange artifacting, this is more of an issue created by Noesis' BC7 encoder than the TGA format. This is how the artifacting looks like in-game:
