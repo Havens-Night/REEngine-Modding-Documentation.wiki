@@ -73,13 +73,11 @@ TGA files are natively supported by Photoshop which makes the process a bit easi
 * Open the newly exported texture in Noesis and you should see something like this:
 <img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/Photoshop/ree-textures-ps-05.png">
 
-* Right click on the `.tga` file and select `Export` in the "Export Media" popup window choose the extension of the original `.tex` file.
-> In the example we are converting to a RE7RT texture so `.tex.35` will be the "Main output type"
+* Right click on the `.tga` file and select `Export` in the "Export Media" popup window choose the extension of the original `.tex` file. In this example we are converting to a RE7RT texture so `.tex.35` will be set for the "Main output type"
 <img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/Photoshop/ree-textures-ps-06.png">
 
-* In the "Export over tex" popup window select `Browse` and choose the **original** `.tex` file to export over by clicking `Open`.
+* In the "Export over tex" popup window select `Browse` and choose the **original** `.tex` file to export over by clicking `Open`. Click `OK` in the "Export over tex" window and you should be done.
 <img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/Photoshop/ree-textures-ps-07.png">
-
 
 ## Texture Types:
 Here you can find a list of what each abbreviation stands for. Textures are going to be in channel order from left to right: Red, Green, Blue and Alpha.
