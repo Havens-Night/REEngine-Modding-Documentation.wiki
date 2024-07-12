@@ -5,5 +5,5 @@
 ## [Textures](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Textures)
 * ### [Overview](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Textures#about-re-engine-textures)
 * ### [Previewing and Exporting](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Textures#viewing-and-exporting-textures-with-noesis)
-* ### Converting TGA/DDS to TEX
+* ### [Converting TGA/DDS to TEX](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Textures#converting-tga-or-dds-to-tex)
 * ### [Types](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Textures#texture-types)
