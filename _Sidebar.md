@@ -6,8 +6,8 @@
 * ### [Overview](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Textures#about-re-engine-textures)
 * ### [Previewing and Exporting](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Textures/#previewing-and-exporting-textures-with-noesis)
 * ### [Converting TGA/DDS to TEX](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Textures#converting-tga-or-dds-to-tex)
-  * ### [TGA](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Textures/#tga-to-tex)
   * ### DDS
+  * ### [TGA](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Textures/#tga-to-tex)
 * ### [Types](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Textures#texture-types)
   * ### [ALBD](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Textures#albd---albedodielectric)
   * ### [ALBM](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Textures#albm---albedometallic)
