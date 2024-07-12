@@ -4,6 +4,8 @@
 * ### [Extracting Game Files](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Extracting-Game-Files)
 ## [Textures](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Textures)
 * ### [Overview](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Textures#about-re-engine-textures)
-* ### [Previewing and Exporting](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Textures#viewing-and-exporting-textures-with-noesis)
+* ### [Previewing and Exporting](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Textures/#previewing-and-exporting-textures-with-noesis)
 * ### [Converting TGA/DDS to TEX](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Textures#converting-tga-or-dds-to-tex)
+  * ### [TGA](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Textures/#tga-to-tex)
+  * ### DDS
 * ### [Types](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Textures#texture-types)
