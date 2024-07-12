@@ -17,7 +17,7 @@ You can find 2 different set of textures for most models, the ones next to the `
 Replacing the low-resolution texture with the high-resoultion texture will force the game to always load the hi-res file.
 This can make packing mods simpler because you don't have to include the streaming folder in your mods. However, forcing the streaming textures can impact performance, so it is **recommended** that you include high- and low-resolution textures in your mods.
 
-## Viewing and exporting textures with Noesis:
+## Previewing and exporting textures with Noesis:
 
 After [extracting the game files](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Extracting-Game-Files) you can preview, export and convert `.tex` using Noesis.
 \
