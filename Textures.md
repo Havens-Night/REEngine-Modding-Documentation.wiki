@@ -18,7 +18,7 @@ Replacing the low-resolution texture with the high-resoultion texture will force
 This can make packing mods simpler because you don't have to include the streaming folder in your mods. However, forcing the streaming textures can impact performance, so it is **recommended** that you include high- and low-resolution textures in your mods.
 
 > [!note]
-> If you have no experience with PBR Textures these guides might help:
+> If you're unfamiliar with PBR Textures these guides might help:
 > - [The PBR Guide - Part 1](https://creativecloud.adobe.com/cc/learn/substance-3d-designer/web/the-pbr-guide-part-1?locale=en)
 > - [The PBR Guide - Part 2](https://creativecloud.adobe.com/cc/learn/substance-3d-designer/web/the-pbr-guide-part-2?locale=en)\
 > *An Adobe account is required to access these links.
