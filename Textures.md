@@ -181,6 +181,14 @@ If only 2 textures are shown assume that the first texture takes up the Red, Gre
 
 ***
 
+### OCSD - OcclusionCavitySSSDetail
+
+***
+
+### OCTD - OcclusionCavityTranslucentDetail
+
+***
+
 ### VECM - VectorMask
 > One of the rarest texture types in RE Engine games, where the RGB channels are used to store vector directions and the Alpha channel is used as mask.
 <img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/ree-textures-vecm.png">
