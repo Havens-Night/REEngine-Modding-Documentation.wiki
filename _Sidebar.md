@@ -19,11 +19,15 @@
   * ### [ATOC](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Textures#atoc---alphatranslucentocclusioncavity)
   * ### [ATOD](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Textures#atod---alphatranslucentocclusiondirtmask)
   * ### [ATOS](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Textures#atos---alphatranslucentocclusionsubsurfacescattering)
+  * ### [EMI](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Textures#emi---emissivemask)
   * ### [LYMO](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Textures#lymo---layermaskocclusion)
   * ### [NRMR](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Textures#nrmr---normalroughness)
   * ### [NRRA](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Textures#nrra---normalroughnessalpha)
   * ### [NRRC](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Textures#nrrc---normalroughnesscavity)
+  * ### [NRRO](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Textures#nrro---normalroughnessocclusion)
   * ### [NRRT](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Textures#nrrt---normalroughnesstranslucent)
+  * ### [OCSD](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Textures#ocsd---occlusioncavitysssdetail)
+  * ### [OCTD](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Textures#octd---occlusioncavitytranslucentdetail)
   * ### [VECM](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Textures#vecm---vectormask)
 
 </details>
