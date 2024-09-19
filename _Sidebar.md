@@ -21,7 +21,7 @@
   * ### [ATOS](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Textures#atos---alphatranslucentocclusionsubsurfacescattering)
   * ### [LYMO](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Textures#lymo---layermaskocclusion)
   * ### [NRMR](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Textures#nrmr---normalroughness)
-  * ### [NRRA](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Textures#nrra---normalroughnessalphamap)
+  * ### [NRRA](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Textures#nrra---normalroughnessalpha)
   * ### [NRRC](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Textures#nrrc---normalroughnesscavity)
   * ### [NRRT](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Textures#nrrt---normalroughnesstranslucent)
   * ### [VECM](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Textures#vecm---vectormask)
