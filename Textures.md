@@ -120,7 +120,7 @@ If only 2 textures are shown assume that the first texture takes up the Red, Gre
 
 ***
 
-### EMI - Emissive
+### EMI - EmissiveMask
 
 ***
 
@@ -143,7 +143,7 @@ If only 2 textures are shown assume that the first texture takes up the Red, Gre
 | Alpha | Roughness |
 ***
 
-### NRRA - NormalRoughnessAlphaMap 
+### NRRA - NormalRoughnessAlpha
 > Same as NRRC but instead of a cavity map on the Blue channel it stores an alpha mask texture.
 
 <img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/ree-textures-nrra.png">
