@@ -120,6 +120,10 @@ If only 2 textures are shown assume that the first texture takes up the Red, Gre
 
 ***
 
+### EMI - Emissive
+
+***
+
 ### LYMO - LayerMaskOcclusion
 > Three different mask textures and an AO map for the Alpha, most commonly used for environment assets.
 <img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/ree-textures-lymo.png">
@@ -164,6 +168,10 @@ If only 2 textures are shown assume that the first texture takes up the Red, Gre
 | Green  | Normal Y  |
 | Blue | Cavity |
 | Alpha | Normal X |
+
+***
+
+### NRRO - NormalRoughnessOcclusion
 
 ***
 
