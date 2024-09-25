@@ -1,6 +1,7 @@
 # [Home](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki)
 * ### [Tools](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki#tools)
 * ### [Installing Mods](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Installing-Mods)
+* ### [Packaging Mods](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Packaging-Mods)
 * ### [Extracting Game Files](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Extracting-Game-Files)
 ## [Textures](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Textures)
 * ### [Overview](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Textures#about-re-engine-textures)
