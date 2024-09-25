@@ -1,4 +1,4 @@
-# Welcome to the RE Engine Modding Wiki!
+# [Welcome to the RE Engine Modding Wiki!](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki)
 
 ### Table of Contents:
 > 1. [Installing Mods](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Installing-Mods)
@@ -37,3 +37,6 @@
 | --------  | ------------------- | --------------------- |
 | DD2 Editor | A tool to edit various user data files in the game assets | [Nexus Mods](https://www.nexusmods.com/dragonsdogma2/mods/522)
 | DD2 EFX Template | Dragon's Dogma 2 EFX Template for 010 Editor | [GitHub](https://github.com/ZippoIG/DD2-EFX-Template)
+***
+### Discord:
+[<img src="https://github.com/Modding-Haven/.github/blob/main/MHBranding/MH_Banner_1400x200.png">](https://discord.gg/modding-haven-718224210270617702)
