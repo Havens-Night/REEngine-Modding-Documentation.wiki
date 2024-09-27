@@ -28,6 +28,7 @@ name = My Texture Replacement
 version = 1.0
 author = YourUsername
 description = Replaces the default texture with a custom one.
+screenshot = thumbnail.png
 
 [Options]
 category = Textures
@@ -78,6 +79,7 @@ name = My Awesome Script
 version = 1.0
 author = YourUsername
 description = This mod adds awesome functionality to the game.
+screenshot = thumbnail.png
 
 [Options]
 category = Scripts
