@@ -32,3 +32,5 @@
   * ### [VECM](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Textures#vecm---vectormask)
 
 </details>
+
+## [ID Lookups](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/ID-Lookups)
