@@ -34,3 +34,5 @@
 </details>
 
 ## [ID Lookups](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/ID-Lookups)
+
+* ### [Dead Rising Deluxe Remaster](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/ID-Lookups#dead-rising-deluxe-remaster)
