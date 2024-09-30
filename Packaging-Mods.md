@@ -2,9 +2,6 @@
 This guide will walk you through the process of packaging a file replacement mod and a Lua script mod for REFramework (REF) with the intent of using [Fluffy Mod Manager](https://www.fluffyquack.com/) as the install method.
 
 ## Packaging a File Replacement Mod:
-
-File replacement mods involve replacing existing game files with your modified ones. These can be textures, models or other game assets.
-
 ### Folder Structure:
 ```
 MyModName/
@@ -41,9 +38,6 @@ requirement = [Required Mod Name]
 Once the folder structure is in place, zip the `MyModName` folder. The zipped file should contain the `modinfo.ini`, `thumbnail.png`, and the `natives` folder with your modified files. Now your mod is ready to be installed through Fluffy Mod Manager.
 
 ## Packaging a Lua Script Mod:
-
-When packaging a Lua script mod, you need to follow a specific folder structure to ensure it works seamlessly with Fluffy Mod Manager.
-
 ### Folder Structure:
 ```
 MyModName/
