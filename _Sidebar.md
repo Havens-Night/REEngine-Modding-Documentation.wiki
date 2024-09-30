@@ -36,3 +36,5 @@
 ## [ID Lookups](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/ID-Lookups)
 
 * ### [Dead Rising Deluxe Remaster](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/ID-Lookups#dead-rising-deluxe-remaster)
+* ### [Dragon's Dogma 2](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/ID-Lookups#dragons-dogma-2)
+* ### [Resident Evil 4 Remake](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/ID-Lookups#resident-evil-4-remake)
