@@ -35,7 +35,7 @@ requirement = [Required Mod Name]
 
 ### Zipping the Mod:
 
-Once the folder structure is in place, zip the `MyModName` folder. The zipped file should contain the `modinfo.ini`, `thumbnail.png`, and the `natives` folder with your modified files. Now your mod is ready to be installed through Fluffy Mod Manager.
+Once the folder structure is in place, zip the `MyModName` folder. The zipped file should contain the `modinfo.ini`, `thumbnail.png`, and the `natives` folder with your modified files.
 
 ## Packaging a Lua Script Mod:
 ### Folder Structure:
@@ -75,7 +75,7 @@ requirement = [Required Mod Name]
 
 ### Zipping the Mod:
 
-Once your folder structure is set, zip the entire `MyModName` folder. Ensure that the zipped file contains the `modinfo.ini`, `thumbnail.png`, and the `reframework/autorun/` folder with your Lua script inside. This zipped file can now be installed using Fluffy Mod Manager.
+Once your folder structure is set, zip the entire `MyModName` folder. Ensure that the zipped file contains the `modinfo.ini`, `thumbnail.png`, and the `reframework/autorun/` folder with your Lua script inside.
 
 ## Adding a Thumbnail:
 
