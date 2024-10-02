@@ -32,7 +32,7 @@ You’ll need [Fluffy Mod Manager](https://www.fluffyquack.com/) to install the 
 
 [Photoshop](https://www.adobe.com/products/photoshop.html) or a comparable image editor is required. If you are using Photoshop, install the [Intel DDS plugin](https://www.intel.com/content/www/us/en/developer/articles/tool/intel-texture-works-plugin.html).
 
-If you do not have Photoshop, you can do your texture editing in any other image editor and use [Paint.NET](https://www.getpaint.net/) to save the edited texture as as a DDS file.
+If you do not have Photoshop, you can do your texture editing in any other image editor and use [Paint.NET](https://www.getpaint.net/) to save the edited texture as a DDS file.
 
 ### RE Mesh Editor Installation
 
