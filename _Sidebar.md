@@ -33,6 +33,9 @@
 
 </details>
 
+## [Models](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Models)
+* ### [Blender Workflow](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Custom-Model-Importing-Guide)
+
 ## [ID Lookups](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/ID-Lookups)
 
 * ### [Dead Rising Deluxe Remaster](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/ID-Lookups#dead-rising-deluxe-remaster)
