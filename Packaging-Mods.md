@@ -23,7 +23,7 @@ MyModName/
 [Mod Info]
 name = My Texture Replacement
 version = 1.0
-author = YourUsername
+author = Username
 description = Replaces the default texture with a custom one.
 screenshot = thumbnail.png
 
@@ -63,7 +63,7 @@ MyModName/
 [Mod Info]
 name = My Awesome Script
 version = 1.0
-author = YourUsername
+author = Username
 description = This mod adds awesome functionality to the game.
 screenshot = thumbnail.png
 
