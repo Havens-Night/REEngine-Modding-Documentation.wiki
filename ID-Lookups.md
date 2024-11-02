@@ -5,7 +5,7 @@
 ## Dragon's Dogma 2
 - [Item IDs](https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/ID_LookupTables/DD2/DD2_ITEM_NAME_LOOKUP.json)
 
-## Monster Hunter Wilds:
+## Monster Hunter Wilds
 - [Demo: Item IDs](https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/ID_LookupTables/MHWS/ITEM_NAME_LOOKUP.json)
 - [Demo: Item GUIDs](https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/ID_LookupTables/MHWS/ITEM_INFO_LOOKUP_BY_GUID.json)
 
