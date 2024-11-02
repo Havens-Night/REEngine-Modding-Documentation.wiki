@@ -6,8 +6,8 @@
 - [Item IDs](https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/ID_LookupTables/DD2/DD2_ITEM_NAME_LOOKUP.json)
 
 ## Monster Hunter Wilds:
-- [Demo: IDs](https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/ID_LookupTables/MHWS/ITEM_NAME_LOOKUP.json)
-- [Demo: GUIDs](https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/ID_LookupTables/MHWS/ITEM_INFO_LOOKUP_BY_GUID.json)
+- [Demo: Item IDs](https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/ID_LookupTables/MHWS/ITEM_NAME_LOOKUP.json)
+- [Demo: Item GUIDs](https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/ID_LookupTables/MHWS/ITEM_INFO_LOOKUP_BY_GUID.json)
 
 ## Resident Evil 4 Remake
 - [Main Game: Item IDs](https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/ID_LookupTables/RE4R/RE4R_CH_ITEM_NAME_LOOKUP.json)
