@@ -19,9 +19,8 @@ This can make packing mods simpler because you don't have to include the streami
 
 > [!note]
 > If you're unfamiliar with PBR Textures these guides might help:
-> - [The PBR Guide - Part 1](https://creativecloud.adobe.com/cc/learn/substance-3d-designer/web/the-pbr-guide-part-1?locale=en)
-> - [The PBR Guide - Part 2](https://creativecloud.adobe.com/cc/learn/substance-3d-designer/web/the-pbr-guide-part-2?locale=en)\
-> *An Adobe account is required to access these links.
+> - [The PBR Guide - Part 1](https://www.adobe.com/learn/substance-3d-designer/web/the-pbr-guide-part-1)
+> - [The PBR Guide - Part 2](https://www.adobe.com/learn/substance-3d-designer/web/the-pbr-guide-part-2)
 
 ## Previewing and exporting textures with Noesis:
 
