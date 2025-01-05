@@ -7,7 +7,7 @@ Whenever an RE Engine game gets patched a new `.pak` archive is added to the roo
 \
 `F:\SteamLibrary\steamapps\common\RESIDENT EVIL 4  BIOHAZARD RE4\re_chunk_000.pak.patch_001.pak`
 
-> [!warning] 
+> [!note] 
 Patch archives always have the most up to date version of a file, and it is required that you use those files otherwise you will get a black screen when trying to boot up a game.
 
 DLC archives are stored in the `dlc` folder.
