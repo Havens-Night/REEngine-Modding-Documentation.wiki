@@ -172,6 +172,14 @@ If only 2 textures are shown assume that the first texture takes up the Red, Gre
 ***
 
 ### NRRO - NormalRoughnessOcclusion
+<img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/ree-textures-nrro.png">
+
+| Channel  | Texture |
+| ------------- | ------------- |
+| Red  | Roughness  |
+| Green  | Normal Y  |
+| Blue | Ambient Occlusion |
+| Alpha | Normal X |
 
 ***
 
@@ -189,11 +197,13 @@ If only 2 textures are shown assume that the first texture takes up the Red, Gre
 
 ***
 
-### OCSD - OcclusionCavitySSSDetail
+### OCSD - OcclusionCavitySubSurfaceScatteringDetail
+<img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/ree-textures-ocsd.png">
 
 ***
 
 ### OCTD - OcclusionCavityTranslucentDetail
+<img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/ree-textures-octd.png">
 
 ***
 
