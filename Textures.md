@@ -24,7 +24,7 @@ This can make packing mods simpler because you don't have to include the streami
 
 ## Previewing and exporting textures with Noesis:
 
-After [extracting the game files](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Extracting-Game-Files) you can preview, export and convert `.tex` using Noesis.
+After [extracting the game files](https://github.com/Modding-Haven/REEngine-Modding-Documentation/wiki/Extracting-Game-Files) you can preview, export and convert `.tex` files using Noesis.
 \
 To do so follow these steps:
 
