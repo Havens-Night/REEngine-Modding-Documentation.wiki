@@ -36,7 +36,7 @@ To do so follow these steps:
 * Opening a `.tex` file with Noesis will automatically load it, once the plugin is installed.
 
 > [!tip]
-> To change the Alpha channel's blending mode, click on the highlighted icon on the texture preview tab:
+> To change the Alpha channel's blending mode, click on the highlighted icon in the texture preview tab:
 <img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Noesis-Tex/ree-noesis-tex-01.png" height = 120>
 
 ***
