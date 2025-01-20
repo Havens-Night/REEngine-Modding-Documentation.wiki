@@ -15,7 +15,7 @@ DLC archives are stored in the `dlc` folder.
 `F:\SteamLibrary\steamapps\common\RESIDENT EVIL 4  BIOHAZARD RE4\dlc\re_dlc_stm_2109300.pak`
 
 ## Extracting game files with RETool:
-To dump the files from an archive you will RETool and the corresponding file list. 
+To dump the files from an archive you will need RETool and the corresponding file list. 
 
 - Download the latest version of [RETool](https://www.fluffyquack.com/tools/REtool.rar) from Fluffy's website.
 - Download the file list for the game you want to unpack from Ekey's "REE.PAK.Tool" [GitHub Repository](https://github.com/Ekey/REE.PAK.Tool).
