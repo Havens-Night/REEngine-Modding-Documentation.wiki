@@ -133,6 +133,8 @@ If only 2 textures are shown assume that the first texture takes up the Red, Gre
 ### NRMR - NormalRoughness
 > The normal map's format is DirectX. Which means that the Red channel corresponds to the X component of the surface normal vector and the Green channel to the Y component. The Blue channel would hold the Z component of the surface vector but since we are in 2D that is omitted and because of that it should be left as white.
 
+> Normal Map Types that store the normal data in their Green and Alpha channels use normal vectors that are rotated by +45°, squared, and then multiplied by the sign of the normal vector. For more information check out [this](https://jcgt.org/published/0003/02/01/paper.pdf) paper.
+
 <img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/ree-textures-nrmr.png">
 
 | Channel  | Texture |
