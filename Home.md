@@ -19,6 +19,7 @@
 | RE_MESH-Noesis-Plugin | A plugin for Rich Whitehouse's Noesis to import and export RE Engine Meshes and Textures | [GitHub](https://github.com/alphazolam/fmt_RE_MESH-Noesis-Plugin)
 | RE_RSZ | 010 Editor Binary Template for editing RE Engine game files | [GitHub](https://github.com/alphazolam/RE_RSZ)
 | RE Mesh Editor | Blender addon for importing and exporting RE Engine mesh and mdf2 files natively in Blender | [GitHub](https://github.com/NSACloud/RE-Mesh-Editor)
+| RE Asset Library | Blender addon for easy browsing and extraction of RE Engine game files. | [GitHub](https://github.com/NSACloud/RE-Asset-Library)
 | RE Chain Editor | Blender addon for creating and editing RE Engine physics bone (chain) files | [GitHub](https://github.com/NSACloud/RE-Chain-Editor)
 | RE Toolbox | Companion Blender addon for RE Mesh Importer. Includes set of tools to make editing RE Engine meshes easier | [GitHub](https://github.com/NSACloud/RE-Toolbox)
 | RE MSG Converter | Able to convert .msg file into txt / json / csv format and back | [GitHub](https://github.com/dtlnor/REMSG_Converter)
