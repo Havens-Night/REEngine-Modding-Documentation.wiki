@@ -2,6 +2,8 @@ _Guide by NSA Cloud_
 
 THIS GUIDE IS A WORK IN PROGRESS, IT IS NOT FINISHED YET.
 
+Finishing this guide is on hold until Monster Hunter Wilds textures are able to loaded into the game without crashing.
+
 Images still need to be added and wording needs improvement in some areas.
 
 # Introduction
