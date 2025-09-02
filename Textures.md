@@ -82,6 +82,52 @@ TGA is a lossless format and is overall a more consistent format to work with, i
 * In the "Export over tex" popup window select `Browse` and choose the **original** `.tex` file to export over by clicking `Open`. Click `OK` in the "Export over tex" window and you should be done.
 <img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/Photoshop/ree-textures-ps-07.png">
 
+***
+
+### DDS to TEX
+* To import a DDS file just go to `File > Open` and select the file you wish to edit.
+<img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/Photoshop/ree-textures-ps-01.png">
+
+* Once imported you should see something like this: 
+<img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/Photoshop/ree-textures-ps-08.png">
+
+* If you don't have the `Channels` tab you can enable it in `Window > Channels`
+<img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/Photoshop/ree-textures-ps-03.png">
+
+* After you are done editing go to `File > Save a Copy` or use the hotkey `Alt + Ctrl + S` and select `Intel® Texture Works (*.DDS;*.DDS)`
+<img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/Photoshop/ree-textures-ps-09.png">
+
+* You'll come across a window with a bunch of settings to set for export.
+
+* `Texture Type` should always be set to `Color + Alpha`, and `Mip Maps` should always be set to `Auto Generate`. `Compression` needs to be changed depending on the type of texture you're exporting.
+
+### ALBM/ALBD
+<img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/Photoshop/ree-textures-ps-10.png">
+
+### NRMR/ATOS/ATOC/NRRA/Any Texture Type that isn't an Albedo
+<img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/Photoshop/ree-textures-ps-11.png">
+
+
+## Multiple ways to convert your DDS file to TEX
+
+### Blender
+
+- Once [RE Mesh Editor](https://github.com/NSACloud/RE-Mesh-Editor) is installed, head to the `RE Mesh` tab in the N panel, change the `Active Game` to the game you want to export the texture to. Drag and drop the .DDS file(s) in the viewport, then select `Convert DDS/Tex Files`. You will find the .TEX files in the same directory as your original .DDS files.
+
+https://github.com/user-attachments/assets/72c401d7-1b7b-4507-9735-90ea96e459a8
+
+### Noesis
+
+- Open the .DDS texture in Noesis and you should see something like this:
+<img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/Photoshop/ree-textures-ps-12.png">
+
+- Right click on the .dds file and select Export in the "Export Media" popup window choose the extension of the original .tex file. In this example we are converting to a RE4R texture so .143221013 will be set for the "Main output type"
+<img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/Photoshop/ree-textures-ps-13.png">
+
+- In the "Export over tex" popup window select Browse and choose the original .tex file to export over by clicking Open. Click OK in the "Export over tex" window and you should be done.
+<img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/Photoshop/ree-textures-ps-14.png">
+
+
 ## Texture Types:
 Here you can find a list of what each abbreviation stands for. Textures are going to be in channel order from left to right: Red, Green, Blue and Alpha.
 If only 2 textures are shown assume that the first texture takes up the Red, Green and Blue channels and the second texture goes on the Alpha channel unless stated otherwise.
