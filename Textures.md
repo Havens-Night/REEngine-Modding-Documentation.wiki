@@ -108,7 +108,7 @@ TGA is a lossless format and is overall a more consistent format to work with, i
 <img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/Photoshop/ree-textures-ps-11.png">
 
 
-## Multiple ways to convert your DDS file to TEX
+## Multiple ways to convert your DDS file(s) to TEX
 
 ### Blender
 
