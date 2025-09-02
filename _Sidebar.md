@@ -7,7 +7,7 @@
 * ### [Overview](https://github.com/Havens-Night/REEngine-Modding-Documentation/wiki/Textures#about-re-engine-textures)
 * ### [Previewing and Exporting](https://github.com/Havens-Night/REEngine-Modding-Documentation/wiki/Textures/#previewing-and-exporting-textures-with-noesis)
 * ### [Converting to TEX](https://github.com/Havens-Night/REEngine-Modding-Documentation/wiki/Textures#converting-tga-or-dds-to-tex)
-  * ### DDS
+  * ### [DDS](https://github.com/Havens-Night/REEngine-Modding-Documentation/wiki/Textures/#dds-to-tex)
   * ### [TGA](https://github.com/Havens-Night/REEngine-Modding-Documentation/wiki/Textures/#tga-to-tex)
 <details>
 <summary>
