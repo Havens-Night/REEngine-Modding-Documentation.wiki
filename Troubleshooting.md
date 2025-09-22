@@ -1,11 +1,11 @@
 This page will include some common issues/mistakes that might give you some trouble while working on a mod.
 
-- [I exported custom assets to the game, but I don't see any changes, everything looks vanilla. What am I doing wrong?](#no-changes)
-- [I exported a custom model to the game, but all I see is a bunch of orange and white squares on it. What happened?](#checkerboard)
-- [I've installed my mod, and the game loads infinitely. What's going on?](#infinite-load)
-- [I've modified the skeleton of the model I'm replacing to adapt it to the proportions of my model, but the result looks distorted in the game. What am I doing wrong?](#skeleton)
-- [My character mod causes huge stutters when shooting enemies close-up or going into water. What's going on?](#stutters)
-- [Do I need to mod the textures in the "streaming" folder?](#streaming)
+* ### [I exported custom assets to the game, but I don't see any changes, everything looks vanilla. What am I doing wrong?](#no-changes)
+* ### [I exported a custom model to the game, but all I see is a bunch of orange and white squares on it. What happened?](#checkerboard)
+* ### [I've installed my mod, and the game loads infinitely. What's going on?](#infinite-load)
+* ### [I've modified the skeleton of the model I'm replacing to adapt it to the proportions of my model, but the result looks distorted in the game. What am I doing wrong?](#skeleton)
+* ### [My character mod causes huge stutters when shooting enemies close-up or going into water. What's going on?](#stutters)
+* ### [Do I need to mod the textures in the "streaming" folder?](#streaming)
 
 <a name="no-changes"></a>
 ## I exported custom assets to the game, but I don't see any changes, everything looks vanilla. What am I doing wrong?
