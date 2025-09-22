@@ -3,6 +3,7 @@
 * ### [Installing Mods](https://github.com/Havens-Night/REEngine-Modding-Documentation/wiki/Installing-Mods)
 * ### [Packaging Mods](https://github.com/Havens-Night/REEngine-Modding-Documentation/wiki/Packaging-Mods)
 * ### [Extracting Game Files](https://github.com/Havens-Night/REEngine-Modding-Documentation/wiki/Extracting-Game-Files)
+* ### [Troubleshooting](https://github.com/Havens-Night/REEngine-Modding-Documentation/wiki/Troubleshooting)
 ## [Textures](https://github.com/Havens-Night/REEngine-Modding-Documentation/wiki/Textures)
 * ### [Overview](https://github.com/Havens-Night/REEngine-Modding-Documentation/wiki/Textures#about-re-engine-textures)
 * ### [Previewing and Exporting](https://github.com/Havens-Night/REEngine-Modding-Documentation/wiki/Textures/#previewing-and-exporting-textures-with-noesis)
