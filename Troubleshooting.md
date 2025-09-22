@@ -1,6 +1,6 @@
 This page will include some common issues/mistakes that might give you some trouble while working on a mod.
 
-- [I exported custom assets to the game, but I simply don't see any changes, everything looks like vanilla. What am I doing wrong?](#no-changes)
+- [I exported custom assets to the game, but I don't see any changes, everything looks vanilla. What am I doing wrong?](#no-changes)
 - [I exported a custom model to the game, but all I see is a bunch of orange and white squares on it. What happened?](#checkerboard)
 - [I've installed my mod, and the game loads infinitely. What's going on?](#infinite-load)
 - [I've modified the skeleton of the model I'm replacing to adapt it to the proportions of my model, but the result looks distorted in the game. What am I doing wrong?](#skeleton)
@@ -8,7 +8,7 @@ This page will include some common issues/mistakes that might give you some trou
 - [Do I need to mod the textures in the "streaming" folder?](#streaming)
 
 <a name="no-changes"></a>
-## I exported custom assets to the game, but I simply don't see any changes, everything looks like vanilla. What am I doing wrong?
+## I exported custom assets to the game, but I don't see any changes, everything looks vanilla. What am I doing wrong?
 
 Make sure the folder paths of your mod look correct, and make sure the file you're editing **truly** is the asset the game is using. Games often contain duplicate leftover assets (especially UI textures), so you might have to do some more digging to find what you really need.
 
