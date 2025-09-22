@@ -14,7 +14,8 @@
 | --------  | ------------------- | --------------------- |
 | Fluffy Mod Manager | Mod manager that can modify RE Engine's PAK archives to load loose game assets outside of the archive | [Website](https://www.fluffyquack.com/) |
 | RETool | Tool to extract PAK archives and convert textures to/from DDS | [Website](https://www.fluffyquack.com/) |
-| REE.PAK.Tool | Another tool to extract/repack PAK archives, and file lists for games | [GitHub](https://github.com/Ekey/REE.PAK.Tool) |
+| ree-pak-gui | Tool to extract/repack PAK archives, and contains file lists for games | [GitHub](https://github.com/eigeen/ree-pak-gui) |
+| REE.PAK.Tool | Another tool to extract/repack PAK archives, and contains file lists for games | [GitHub](https://github.com/Ekey/REE.PAK.Tool) |
 | REFramework | Scripting platform, modding tool, developer tools for RE Engine games | [GitHub](https://github.com/praydog/REFramework) / [Documentation](https://cursey.github.io/reframework-book/) |
 | RE_MESH-Noesis-Plugin | A plugin for Rich Whitehouse's Noesis to import and export RE Engine Meshes and Textures | [GitHub](https://github.com/alphazolam/fmt_RE_MESH-Noesis-Plugin)
 | RE_RSZ | 010 Editor Binary Template for editing RE Engine game files | [GitHub](https://github.com/alphazolam/RE_RSZ)
