@@ -46,6 +46,8 @@ Editing face bones is going to result in distorting character faces no matter wh
 
 This is something that you'll definitely encounter if you're using a Blender-Noesis workflow. This happens because of Blender's original FBX Exporter. To properly understand this issue, we need to understand that RE Engine uses the models' second UV Layout to spread blood/wet effects. When importing an FBX exported with Blender's vanilla FBX Exporter into Noesis, we can actually visualize the issue by going into **Tools > Data Viewer > Model > Meshes > Select UV2 of any mesh**. There you'll see that the vertex data of your UV is distorted.
 
+<img src="https://github.com/Havens-Night/REEngine-Modding-Documentation/blob/main/images/Troubleshooting/tbs_ex4.png">
+
 The main suggestion would be to ditch the Noesis workflow entirely, and use [RE Mesh Editor](https://github.com/NSACloud/RE-Mesh-Editor) instead, which fixes the issue, is actively maintained, and comes with tons of other quality of life improvements to the workflow as well. If you really want to use Noesis for a particular reason, you can fix the issue by exporting your FBX with the Better FBX Exporter addon. Another solution is to delete the second UV layout from all of your meshes. The Noesis plugin will automatically add the second UV layout to all of them during export anyway - directly copying them from UV1. This will fix the stutter, however blood effects won't look good, since the second UV layout is meant to have the entire model unwrapped.
 
 <a name="streaming"></a>
