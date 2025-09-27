@@ -32,6 +32,8 @@ This happens when the game can't find certain assets. For example, you might hav
 
 Remember that the **.tex** extension always needs to be written in texture paths. Do **NOT** include the "second" file extension (the one with a bunch of numbers). The game won't read the texture if you include that. Also make sure to not include the two starting folders of your extracted game files. "natives/stm" or "natives/x64" need to be excluded from your texture paths.
 
+There could also be mismatching paths in a **.PFB** or **.USER** files. Make sure any and all file references match with the actual filenames.
+
 Another reason why your game might be infinitely loading is outdated files. If you're modding **.PFB** or **.USER** files, make sure the files you're editing have been extracted from the last patch pak included in the game files.
 
 <a name="skeleton"></a>
@@ -47,6 +49,8 @@ Editing face bones is going to result in distorting character faces no matter wh
 This is something that you'll definitely encounter if you're using a Blender-Noesis workflow. This happens because of Blender's original FBX Exporter. To properly understand this issue, we need to understand that RE Engine uses the models' second UV Layout to spread blood/wet effects. When importing an FBX exported with Blender's vanilla FBX Exporter into Noesis, we can actually visualize the issue by going into **Tools > Data Viewer > Model > Meshes > Select UV2 of any mesh**. There you'll see that the vertex data of your UV is distorted.
 
 <img src="https://github.com/Havens-Night/REEngine-Modding-Documentation/blob/main/images/Troubleshooting/tbs_ex4.png">
+
+***
 
 The main suggestion would be to ditch the Noesis workflow entirely, and use [RE Mesh Editor](https://github.com/NSACloud/RE-Mesh-Editor) instead, which fixes the issue, is actively maintained, and comes with tons of other quality of life improvements to the workflow as well. If you really want to use Noesis for a particular reason, you can fix the issue by exporting your FBX with the Better FBX Exporter addon. Another solution is to delete the second UV layout from all of your meshes. The Noesis plugin will automatically add the second UV layout to all of them during export anyway - directly copying them from UV1. This will fix the stutter, however blood effects won't look good, since the second UV layout is meant to have the entire model unwrapped.
 
