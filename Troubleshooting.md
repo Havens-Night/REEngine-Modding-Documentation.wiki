@@ -57,6 +57,6 @@ The main suggestion would be to ditch the Noesis workflow entirely, and use [RE 
 <a name="streaming"></a>
 ## Do I need to mod the textures in the "streaming" folder?
 
-**No**. The games store low-resolution textures in the "default" folder where all assets are located, while they store high-resolution textures in a different folder, such is "streaming". The game bases the use of the different texture versions based on your game settings. However, storing your textures in the same location as the low-resolution textures will make them work even if your game settings are High.
+**No**. The games store low-resolution textures in the "default" folder where all assets are located, while they store high-resolution textures in a different folder, such is "streaming". The game uses the low-res or the high-res textures based on your game settings. However, storing your textures in the same location as the low-resolution textures will make them work even if your game settings are High.
 
 Making your texture setup just like the original game - by making a low-res and high-res version - is possible, but ultimately unnecessary and a waste of space, as this will cause very minimal performance loss, even on lower end systems.
