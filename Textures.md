@@ -145,7 +145,7 @@ If only 2 textures are shown assume that the first texture takes up the Red, Gre
 
 
 ### ATOC - AlphaTranslucentOcclusionCavity
-> Four mask textures where the Alpha channel stores a Cavity map.
+> Four mask textures where the Blue channel stores an Ambient Occlusion map, while the Alpha channel stores a Cavity map.
 <img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/ree-textures-atoc.png">
 
 ***
