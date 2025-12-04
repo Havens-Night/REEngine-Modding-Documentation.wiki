@@ -1,4 +1,4 @@
-This page will include some common issues/mistakes that might give you some trouble while working on a mod.
+## This page will include some common issues/mistakes that might give you some trouble while working on a mod.
 
 * ### [I exported custom assets to the game, but I don't see any changes, everything looks vanilla. What am I doing wrong?](#no-changes)
 * ### [I exported a custom model to the game, but all I see is a bunch of orange and white squares on it. What happened?](#checkerboard)
