@@ -4,7 +4,7 @@
 * ### [I exported a custom model to the game, but all I see is a bunch of orange and white squares on it. What happened?](#checkerboard)
 * ### [I've installed my mod, and the game loads infinitely. What's going on?](#infinite-load)
 * ### [I've modified the skeleton of the model I'm replacing to adapt it to the proportions of my model, but the result looks distorted in the game. What am I doing wrong?](#skeleton)
-* ### [My character mod causes huge stutters when shooting enemies close-up or going into water. What's going on?](#stutters)
+* ### [My character mod causes huge stutters when shooting enemies close-up, when it's raining or when going into water. What's going on?](#stutters)
 * ### [Do I need to mod the textures in the "streaming" folder?](#streaming)
 
 <a name="no-changes"></a>
@@ -44,7 +44,7 @@ In order for skeleton edits to work, you also need to mod the matching **FBXSKEL
 Editing face bones is going to result in distorting character faces no matter what. The solution to this would be to retarget the character's face bones to your new positions, and re-export every single game animation for that character's face. Depending on the game and/or character, this can be a very tedious process. Eye bones, however, can have any position you wish in most cases.
 
 <a name="stutters"></a>
-## My character mod causes huge stutters when shooting enemies close-up or going into water. What's going on?
+## My character mod causes huge stutters when shooting enemies close-up, when it's raining or when going into water. What's going on?
 
 This is something that you'll definitely encounter if you're using a Blender-Noesis workflow. This happens because of Blender's original FBX Exporter. To properly understand this issue, we need to understand that RE Engine uses the models' second UV Layout to spread blood/wet effects. When importing an FBX exported with Blender's vanilla FBX Exporter into Noesis, we can actually visualize the issue by going into **Tools > Data Viewer > Model > Meshes > Select UV2 of any mesh**. There you'll see that the vertex data of your UV is distorted.
 
