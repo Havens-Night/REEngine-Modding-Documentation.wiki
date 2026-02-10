@@ -43,3 +43,5 @@
 * ### [Dragon's Dogma 2](https://github.com/Havens-Night/REEngine-Modding-Documentation/wiki/ID-Lookups#dragons-dogma-2)
 * ### [Monster Hunter Wilds](https://github.com/Havens-Night/REEngine-Modding-Documentation/wiki/ID-Lookups#monster-hunter-wilds)
 * ### [Resident Evil 4 Remake](https://github.com/Havens-Night/REEngine-Modding-Documentation/wiki/ID-Lookups#resident-evil-4-remake)
+## [Misc Tutorials](https://github.com/Havens-Night/REEngine-Modding-Documentation/wiki/Misc-Tutorials)
+* ### [RE Asset Library Creation Tutorial](https://github.com/Havens-Night/REEngine-Modding-Documentation/wiki/How-to-create-a-new-RE-Asset-Library/)
