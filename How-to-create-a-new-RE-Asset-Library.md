@@ -1,18 +1,18 @@
 ### Table of Contents
 
-[1. Creating the Library](https://github.com/Havens-Night/REEngine-Modding-Documentation/wiki/How-to-create-a-new-RE-Asset-Library/_edit#1-creating-the-library)
+[1. Creating the Library](https://github.com/Havens-Night/REEngine-Modding-Documentation/wiki/How-to-create-a-new-RE-Asset-Library#1-creating-the-library)
 
-[2. Extracting Files](https://github.com/Havens-Night/REEngine-Modding-Documentation/wiki/How-to-create-a-new-RE-Asset-Library/_edit#2-extracting-files)
+[2. Extracting Files](https://github.com/Havens-Night/REEngine-Modding-Documentation/wiki/How-to-create-a-new-RE-Asset-Library#2-extracting-files)
 
-[3. Rendering Thumbnails](https://github.com/Havens-Night/REEngine-Modding-Documentation/wiki/How-to-create-a-new-RE-Asset-Library/_edit#3-rendering-thumbnails)
+[3. Rendering Thumbnails](https://github.com/Havens-Night/REEngine-Modding-Documentation/wiki/How-to-create-a-new-RE-Asset-Library#3-rendering-thumbnails)
 
-[4. Labeling Assets](https://github.com/Havens-Night/REEngine-Modding-Documentation/wiki/How-to-create-a-new-RE-Asset-Library/_edit#4-labeling-assets)
+[4. Labeling Assets](https://github.com/Havens-Night/REEngine-Modding-Documentation/wiki/How-to-create-a-new-RE-Asset-Library#4-labeling-assets)
 
-[5. Automating Asset Labeling](https://github.com/Havens-Night/REEngine-Modding-Documentation/wiki/How-to-create-a-new-RE-Asset-Library/_edit#5-automating-asset-labeling)
+[5. Automating Asset Labeling](https://github.com/Havens-Night/REEngine-Modding-Documentation/wiki/How-to-create-a-new-RE-Asset-Library#5-automating-asset-labeling)
 
-[6. Packaging](https://github.com/Havens-Night/REEngine-Modding-Documentation/wiki/How-to-create-a-new-RE-Asset-Library/_edit#6-packaging)
+[6. Packaging](https://github.com/Havens-Night/REEngine-Modding-Documentation/wiki/How-to-create-a-new-RE-Asset-Library#6-packaging)
 
-[7. Creating a Diff (Optional)](https://github.com/Havens-Night/REEngine-Modding-Documentation/wiki/How-to-create-a-new-RE-Asset-Library/_edit#7-creating-a-diff-optional)
+[7. Creating a Diff (Optional)](https://github.com/Havens-Night/REEngine-Modding-Documentation/wiki/How-to-create-a-new-RE-Asset-Library#7-creating-a-diff-optional)
 ## Requirements
 
 To start, make sure you're using [Blender 4.3.2](https://download.blender.org/release/Blender4.3/) and the latest versions of [RE Asset Library](https://github.com/NSACloud/RE-Asset-Library) (and other RE Addons).
@@ -20,7 +20,7 @@ To start, make sure you're using [Blender 4.3.2](https://download.blender.org/re
 Blender 4.3.2 specifically is recommended because newer versions tend to crash while rendering. (As of writing this at least.)
 
 > [!NOTE]
-> If you only want to edit an existing asset library, see steps [4](https://github.com/Havens-Night/REEngine-Modding-Documentation/wiki/How-to-create-a-new-RE-Asset-Library/_edit#4-labeling-assets),[5](https://github.com/Havens-Night/REEngine-Modding-Documentation/wiki/How-to-create-a-new-RE-Asset-Library/_edit#5-automating-asset-labeling) and [7](https://github.com/Havens-Night/REEngine-Modding-Documentation/wiki/How-to-create-a-new-RE-Asset-Library/_edit#7-creating-a-diff-optional).
+> If you only want to edit an existing asset library, see steps [4](https://github.com/Havens-Night/REEngine-Modding-Documentation/wiki/How-to-create-a-new-RE-Asset-Library#4-labeling-assets),[5](https://github.com/Havens-Night/REEngine-Modding-Documentation/wiki/How-to-create-a-new-RE-Asset-Library#5-automating-asset-labeling) and [7](https://github.com/Havens-Night/REEngine-Modding-Documentation/wiki/How-to-create-a-new-RE-Asset-Library#7-creating-a-diff-optional).
 
 ## 1. Creating the Library
 
