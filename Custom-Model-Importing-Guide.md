@@ -1,8 +1,37 @@
 _Guide by NSA Cloud_
 
+## UPDATE 2/27/2026
+I am working on a video guide for the custom model importing process, once that's done, this guide will be finished up.
+
+There's one thing not covered in the guide and that's patch paks.
+
+In MH Wilds and newer (RE9 too in other words), textures can not be loaded as loose files and must be put in patch pak files.
+
+RE Mesh Editor can create patch paks. [RE Asset Library](https://github.com/NSACloud/RE-Asset-Library) must be installed for the option to appear.
+
+### Creating a patch pak with RE Mesh Editor
+
+In the RE Mesh tab near the bottom, you can use the **Create Pak Patch** button to make a patch pak.
+
+To make a patch pak, set up your files as if you were making a loose file mod.
+
+Select the folder containing the natives folder as the mod directory and press OK.
+
+This will generate a patch pak that can be placed in the pak_mods folder inside the game folder.
+
+> [!TIP]
+> If you use the Create Mod Workspace button to make a mod workspace folder, the paths for RE Batch Exporter, texture conversion and patch pak creation will be set automatically.
+
+
+<img width="1293" height="578" alt="image" src="https://github.com/user-attachments/assets/12eae0ed-b6f2-4000-bbce-f97b30d0e055" />
+
+
+***
+
+
 THIS GUIDE IS A WORK IN PROGRESS, IT IS NOT FINISHED YET.
 
-Finishing this guide is on hold until Monster Hunter Wilds textures are able to loaded into the game without crashing.
+
 
 Images still need to be added and wording needs improvement in some areas.
 
@@ -57,13 +86,14 @@ Navigate to the downloaded zip file for the addon and click Install Addon. Be su
 ### Finding the mesh to replace
 
 
-The first step is to find the mesh file for the model you want to replace. If you don't know what it’s called and there are no file ID lists online, RE Framework and EMV Engine can be used to find the mesh name. 
+The first step is to find the mesh file for the model you want to replace. 
 
-You could of course just import each file until you find it, but that can take a long time. This method is more of a surefire way to find what you’re looking for.
+You could of course just import each file until you find it, but that can take a long time.
 
-Start by installing RE Framework if you haven't already. In game, open the RE Framework menu by pressing Insert and enable Developer Tools > Game Object Display. This will show the name of the object underneath it. This often matches the name of the mesh file. 
+[RE Asset Library](https://github.com/NSACloud/RE-Asset-Library) makes this process much easier. You can search for specific models by name or category and import them directly in Blender without having to manually extract them. Read the GitHub page for installation and info on how to use it.
 
-In cases where the name doesn't match the mesh, you can use EMV Engine to search for that game object and find the mesh path it uses. TODO finish this part.
+<img width="1202" height="836" alt="image" src="https://github.com/user-attachments/assets/05effbb2-4dbd-4f20-a614-f28cc084692a" />
+
 
 ### Setting Up Fluffy Manager Mod Folder
   
