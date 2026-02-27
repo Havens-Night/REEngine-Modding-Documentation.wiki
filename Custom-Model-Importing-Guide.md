@@ -7,6 +7,8 @@ There's one thing not covered in the guide and that's patch paks.
 
 In MH Wilds and newer (RE9 too in other words), textures can not be loaded as loose files and must be put in patch pak files.
 
+You can include all of the files for your mod inside the patch pak as well.
+
 RE Mesh Editor can create patch paks. [RE Asset Library](https://github.com/NSACloud/RE-Asset-Library) must be installed for the option to appear.
 
 ### Creating a patch pak with RE Mesh Editor
@@ -21,7 +23,8 @@ This will generate a patch pak that can be placed in the pak_mods folder inside 
 
 > [!TIP]
 > If you use the Create Mod Workspace button to make a mod workspace folder, the paths for RE Batch Exporter, texture conversion and patch pak creation will be set automatically.
-
+>
+> Also, the Copy Mod Files to Game will automatically copy the files for your mod into the game folder for quick testing.
 
 <img width="1293" height="578" alt="image" src="https://github.com/user-attachments/assets/12eae0ed-b6f2-4000-bbce-f97b30d0e055" />
 
