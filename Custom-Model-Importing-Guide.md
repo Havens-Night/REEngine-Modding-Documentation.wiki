@@ -28,7 +28,7 @@ RE Framework is required for patch pak mods to load.
 > [!TIP]
 > If you use the Create Mod Workspace button to make a mod workspace folder, the paths for RE Batch Exporter, texture conversion and patch pak creation will be set automatically.
 >
-> Also, the Copy Mod Files to Game will automatically copy the files for your mod into the game folder for quick testing.
+> Also, pressing Copy Mod Files to Game will automatically copy the files for your mod into the game folder for quick testing.
 
 <img width="1293" height="578" alt="image" src="https://github.com/user-attachments/assets/12eae0ed-b6f2-4000-bbce-f97b30d0e055" />
 
