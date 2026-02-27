@@ -23,6 +23,8 @@ Select the folder containing the natives folder as the mod directory and press O
 
 This will generate a patch pak that can be placed in the pak_mods folder inside the game folder.
 
+RE Framework is required for patch pak mods to load.
+
 > [!TIP]
 > If you use the Create Mod Workspace button to make a mod workspace folder, the paths for RE Batch Exporter, texture conversion and patch pak creation will be set automatically.
 >
