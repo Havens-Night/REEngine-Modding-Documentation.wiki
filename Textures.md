@@ -143,9 +143,14 @@ If only 2 textures are shown assume that the first texture takes up the Red, Gre
 
 ***
 
+### ACOT - AlphaCavityOcclusionTranslucent
+> Same as ATOC but the Green and Alpha channels are swapped.
+<img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/ree-textures-acot.png">
+
+***
 
 ### ATOC - AlphaTranslucentOcclusionCavity
-> Four mask textures where the Blue channel stores an Ambient Occlusion map, while the Alpha channel stores a Cavity map.
+> Four mask textures where the Red channel stores an Alpha Transparency map, the Green channel stores a translucency map, the Blue channel stores an Ambient Occlusion map, while the Alpha channel stores a Cavity map.
 <img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/ree-textures-atoc.png">
 
 ***
@@ -160,9 +165,13 @@ If only 2 textures are shown assume that the first texture takes up the Red, Gre
 
 ### ATOS - AlphaTranslucentOcclusionSubSurfaceScattering
 > ATOS is made up of 4 black and white mask textures, where the Alpha channel stores an SSS map.
-\
-> Often only the Blue channel is used for Ambient Occlusion.
 <img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/ree-textures-atos.png">
+
+***
+
+### SCOT - SSSCavityOcclusionTranslucent
+> Same as ACOT but the Red channel is now a Subsurface Scattering map.
+<img src="https://github.com/Modding-Haven/REEngine-Modding-Documentation/blob/main/images/Textures/ree-textures-scot.png">
 
 ***
 
