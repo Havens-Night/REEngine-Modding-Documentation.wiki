@@ -22,7 +22,7 @@
   * ### [ATOC](https://github.com/Havens-Night/REEngine-Modding-Documentation/wiki/Textures#atoc---alphatranslucentocclusioncavity)
   * ### [ATOD](https://github.com/Havens-Night/REEngine-Modding-Documentation/wiki/Textures#atod---alphatranslucentocclusiondirtmask)
   * ### [ATOS](https://github.com/Havens-Night/REEngine-Modding-Documentation/wiki/Textures#atos---alphatranslucentocclusionsubsurfacescattering)
-  * ### [SCOT](https://github.com/Havens-Night/REEngine-Modding-Documentation/wiki/Textures#acot---ssscavityocclusiontranslucent)
+  * ### [SCOT](https://github.com/Havens-Night/REEngine-Modding-Documentation/wiki/Textures#scot---ssscavityocclusiontranslucent)
   * ### [EMI](https://github.com/Havens-Night/REEngine-Modding-Documentation/wiki/Textures#emi---emissivemask)
   * ### [LYMO](https://github.com/Havens-Night/REEngine-Modding-Documentation/wiki/Textures#lymo---layermaskocclusion)
   * ### [NRMR](https://github.com/Havens-Night/REEngine-Modding-Documentation/wiki/Textures#nrmr---normalroughness)
