@@ -34,12 +34,17 @@ Then browse to the list file you downloaded and press OK.
 
 <img width="724" height="460" alt="image" src="https://github.com/user-attachments/assets/3de8b715-272d-480a-82ff-e15f20df252b" />
 
-After that, press the **Open RE Asset Library Folder** button and navigate to the newly created folder for your game.
+Wait for set up to finish and the new window to close, then proceed to the next step.
+
+## 2. Extracting Files
+
+Press the **Open RE Asset Library Folder** button in the addon preferences and navigate to the newly created folder for your game.
 
 Open the REAssetLibrary_XXX.blend file, make sure that you're using Blender 4.3.2 to open it.
 
-## 2. Extracting Files
 In the top right in the RE Asset tab (press N if you don't see it), press **Set Game Extract Paths**.
+> [!NOTE]
+> **You wont see the RE Asset tab unless you have the REAssetLibrary_XXX blend file open.**
 
 Pick the .exe file for your game. It's recommended to change the Extract Path to something like `C:\EXTRACT` so that file paths don't become too long and fail to extract.
 
