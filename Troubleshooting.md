@@ -23,6 +23,8 @@ Checkerboard pattern (The proper name for those orange and white squares) happen
 
 This can also happen during certain situations in-game. For example, the game might suddenly use a different MDF file for a specific scene in a cutscene. If your model has a different material count and/or material names from the original model and you didn't replace that MDF, you will suddenly see your model getting that checkerboard pattern again. Make sure that all the MDF files used by the game asset are replaced. Alternatively, you can edit the PFB (prefab) file that has a reference to that MDF file, to simply reference the one you've already replaced. This can be done to reduce the file size of your mod, or if you simply want your mod to be more organized, or if your mod is still in a W.I.P state, so you won't have to replace every single MDF file used by the game when you make changes.
 
+If you can't figure out which MDF a mesh is using in a specific moment, you can use [REFramework](https://github.com/praydog/REFramework/releases) with [EMV Engine](https://github.com/SilverEzredes/EMV-Engine-SILVER) to browse through the game's GameObjects and components, and find out the correct path to the MDF.
+
 <img src="https://github.com/Havens-Night/REEngine-Modding-Documentation/blob/main/images/Troubleshooting/tbs_ex3.png">
 
 <a name="infinite-load"></a>
@@ -41,7 +43,7 @@ Another reason why your game might be infinitely loading is outdated files. If y
 
 In order for skeleton edits to work, you also need to mod the matching **FBXSKEL** to the character you're replacing. **FBXSKEL** is the "true" skeleton used by the character, of which edits actually affect the proportions of your model. Keep in mind that editing skeletons is often bound to issues, be it visual or functional. For example, if you make the arms smaller, you'll see that the character is not going to properly reach for objects in cutscenes, resulting awkward.
 
-Editing face bones is going to result in distorting character faces no matter what. The solution to this would be to retarget the character's face bones to your new positions, and re-export every single game animation for that character's face. Depending on the game and/or character, this can be a very tedious process. Eye bones, however, can have any position you wish in most cases.
+For games prior to RE9, editing face bone positions is going to result in distorting character faces no matter what. The solution to this would be to retarget the character's face bones to your new positions, and re-export every single game animation for that character's face. Depending on the game and/or character, this can be a very tedious process. Eye bones, however, can have any position you wish in most cases.
 
 <a name="stutters"></a>
 ## My character mod causes huge stutters when shooting enemies close-up, when it's raining or when going into water. What's going on?
