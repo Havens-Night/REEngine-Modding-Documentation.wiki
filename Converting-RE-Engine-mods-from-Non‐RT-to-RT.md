@@ -159,6 +159,8 @@ Converting textures is very, very simple and will be the fastest part of the con
 
 Open **Blender**, find your mod textures and drag and drop them into the 3D view. This will convert them back to .dds.
 
+Press the **N** key to reveal the side panel and select **RE Mesh** to show the current Active Game.
+
 > [!NOTE]
 **Active Game** does not need set when converting **.tex** to **.dds**. **Only** when converting **.dds** to **.tex**.
 
