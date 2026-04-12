@@ -103,14 +103,14 @@ Since my mod makes changes to Kendo's head mesh. We can simply find the RT versi
 
 I made this mod when I didn't understand materials very well. So I'm gonna take this chance to update them.
 
-Because this is mod gives him glasses, I don't think the material for his face will be a good fit. Instead I'm gonna use the materials from his character model: **natives\STM\sectionroot\character\player\pl5000\pl5000\pl5000.mdf2**
+Because this mod gives him glasses, I don't think the material for his face will be a good fit. Instead I'm gonna use the materials from his character model: **natives\STM\sectionroot\character\player\pl5000\pl5000\pl5000.mdf2**
 
 <img width="996" height="157" alt="explorer_QdBzO6jn1n" src="https://github.com/user-attachments/assets/ab1bbc02-fced-45f5-9d96-be02db26bba3" />
 
 These glasses are taken directly from Tyrell's head mesh from Resident Evil 3 Remake. While we obviously can't convert the MDF file for Resident Evil 2 Remake. We can make copies of Kendo's existing materials and work off of that.
 
 > [!TIP]
-Keep your materials as identical as possible when converting. This also includes any material flags. You can directly transfer parameter values and texture paths from one MDF file to another.
+Use your Non-RT MDF file as a reference when converting to keep your materials identical. This also includes any material flags. You can directly transfer parameter values and texture paths from one MDF file to another.
 
 [finish section]
 
