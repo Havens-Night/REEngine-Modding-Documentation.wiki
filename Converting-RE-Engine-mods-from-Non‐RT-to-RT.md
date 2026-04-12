@@ -27,9 +27,9 @@ Notice the "**[dx11_non-rt]"** tag appended to each title. This is the Non-RT ve
 > [!NOTE]
 You are required to manually downgrade to the Non-RT version of each game if you want to play it. If you haven't done that, then you automatically have the Ray Tracing version.
 
-You can switch between the two by right clicking either game and clicking: Properties > Game Version & Betas
+You can switch between the two by right clicking either game and clicking: **Properties > Game Version & Betas**
 
-[add screenshots]
+<img width="842" height="601" alt="steamwebhelper_SIJ7NDpUY4" src="https://github.com/user-attachments/assets/4944effe-3181-482d-8e1a-394ed2ff2853" />
 
 # Preparation
 File types that will be covered:
@@ -55,22 +55,22 @@ Resident Evil 2 Remake and Resident Evil 3 Remake share bone names for their arm
 
 Open Blender and import your mesh: **File > Import > RE Mesh Editor > RE Mesh**
 
-[add screenshot]
+<img width="766" height="609" alt="blender_DqyuGbawCu" src="https://github.com/user-attachments/assets/078f61ae-bb74-4ebc-bb82-2f212c52b117" />
 
 > [!WARNING]
 Blender v5.1 imports meshes very slow. If you own Blender on Steam, downgrade Blender to v5.0.
 
 I will be converting my [Kendo Glasses](https://www.nexusmods.com/residentevil22019/mods/1618) mod that I made for the Non-RT version of Resident Evil 2 Remake as an example.
 
-[add screenshot]
+<img width="976" height="729" alt="blender_sLSWJJ2ydw" src="https://github.com/user-attachments/assets/15af4a3c-6c2f-4958-9292-0bca45f5e51a" />
 
 Now that the model is imported. We're going to immediately export it: **File > Export > RE Mesh Editor > RE Mesh**
 
-[add screenshot]
+<img width="774" height="615" alt="blender_708VqmiKbB" src="https://github.com/user-attachments/assets/a221b10b-3a2a-4535-915e-8fde0fc5d6d2" />
 
-In the **Blender File View**, click the **Mesh Version** dropdown menu and select "**Resident Evil 2 / 3 Ray Tracing**".
+In the **Blender File View**, click the **Mesh Version** dropdown menu and select "**Resident Evil 2 / 3 Ray Tracing**" and then **Export RE Mesh**.
 
-[add screenshot]
+<img width="1062" height="632" alt="blender_QvnudkLfcj" src="https://github.com/user-attachments/assets/c4e7b6f8-ef1a-43bd-be93-ba9486e37a68" />
 
 A console window will appear for a brief moment while it begins to export your mesh to the new version. Once it's finished, your mesh has been successfully converted to the Ray Tracing version.
 
@@ -91,7 +91,26 @@ These games have some identical material shader names. But that doesn't automati
 > [!CAUTION]
 Avoid converting MDF files for another game even if they share material shader names. Converting an MDF from Non-RT to RT and vice versa will cause issues and may even crash the game.
 
-Not being able to convert materials isn't an issue. You will just need to find and extract the same materials you used for the Non-RT version but now from the RT version. If you need to extract the RT version files, go [here](https://github.com/Havens-Night/REEngine-Modding-Documentation/wiki/Extracting-Game-Files).
+Not being able to convert materials isn't an issue. You will just need to find and extract the same materials you used for the Non-RT version but now from the RT version.
+
+If you need to extract the RT version files before continuing, visit this [page](https://github.com/Havens-Night/REEngine-Modding-Documentation/wiki/Extracting-Game-Files).
+
+Since my mod makes changes to Kendo's head mesh. We can simply find the RT version of that material at: **natives\STM\sectionroot\character\player\pl5000\pl5050\pl5050.mdf2**
+
+<img width="1004" height="461" alt="explorer_wA5GZceXID" src="https://github.com/user-attachments/assets/08a97469-d5f4-46f3-b93f-5ec06d2003f3" />
+
+I made this mod when I didn't understand materials very well. So I'm gonna take this chance to update them.
+
+Because this is mod gives him glasses, I don't think the material for his face will be a good fit. Instead I'm gonna use the materials from his character model: **natives\STM\sectionroot\character\player\pl5000\pl5000\pl5000.mdf2**
+
+<img width="998" height="664" alt="explorer_8sRpQcEpbd" src="https://github.com/user-attachments/assets/9244d6ca-7687-426f-95e9-a13ad6936749" />
+
+<img width="1160" height="920" alt="REasy_Sg77WLXE07" src="https://github.com/user-attachments/assets/199536d7-5541-47c7-b56b-e040cda62817" />
+
+These glasses are taken directly from Tyrell's head mesh from Resident Evil 3 Remake. While we obviously can't convert the MDF file for Resident Evil 2 Remake. We can make copies of Kendo's existing materials and work off of that.
+
+> [!TIP]
+Keep your materials as identical as possible when converting. This also includes any material flags. You can directly transfer parameter values and texture paths from one MDF file to another.
 
 # Finding specific materials
 > [!NOTE]
@@ -174,7 +193,7 @@ Make a copy of your mod folder and rename it to have it separate from the Non-RT
 
 [add screenshot]
 
-> [!NOTE]
+> [!IMPORTANT]
 The "**x64**" folder after the **natives** folder for Resident Evil 2 Remake was changed to "**stm**" for the RT version. This change has already been made for Resident Evil 3 Remake Non-RT and RT.
 
 Find your converted mesh and updated materials and put them in your mod folder. Once that's done, open Fluffy Mod Manager to install our converted mod and then we are ready to test it.
