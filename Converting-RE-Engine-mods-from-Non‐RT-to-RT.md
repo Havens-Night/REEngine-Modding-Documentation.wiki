@@ -113,6 +113,8 @@ These glasses are taken directly from Tyrell's head mesh from Resident Evil 3 Re
 > [!TIP]
 Use your Non-RT MDF file as a reference when converting to keep your materials identical. This also includes any material flags. You can directly transfer parameter values and texture paths from one MDF file to another.
 
+Both Ada and Ben are characters that wear glasses too. So we can take their glass materials and use them for the transparent parts.
+
 When you're finished, it should look something like this:
 
 <img width="205" height="425" alt="REasy_CLRxVymwkx" src="https://github.com/user-attachments/assets/972007b5-30e0-419e-b4bf-07feabfad6f8" />
