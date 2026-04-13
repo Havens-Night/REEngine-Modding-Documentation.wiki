@@ -2,7 +2,7 @@
 
 # Introduction
 > [!IMPORTANT]
-Please do not use this guide to convert mods that you didn't make!
+Please do not use this guide to convert mods that you didn't make without permission!
 
 This guide will cover how to convert your RE Engine mod(s) from Non-RT (Non-Ray Tracing) to the RT (Ray Tracing) versions. This method will mainly pertain to both Resident Evil 2 Remake and Resident Evil 3 Remake as these are older games that have completely new builds to distribute the Ray Tracing update. This process can also be applied vice versa (RT to Non-RT).
 
