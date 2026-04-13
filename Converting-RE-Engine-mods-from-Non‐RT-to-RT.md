@@ -97,6 +97,9 @@ Not being able to convert materials isn't an issue. You will just need to find a
 
 If you need to extract the RT version files before continuing, visit this [page](https://github.com/Havens-Night/REEngine-Modding-Documentation/wiki/Extracting-Game-Files).
 
+> [!NOTE]
+If you don't have the disk space to extract game files, you can use REasy's PAK Browser to only extract files that you need.
+
 Since my mod makes changes to Kendo's head mesh. We can simply find the RT version of that material at: **natives\STM\sectionroot\character\player\pl5000\pl5050\pl5050.mdf2**
 
 <img width="877" height="158" alt="explorer_dQLNCDm8nH" src="https://github.com/user-attachments/assets/64309a6f-801d-44f3-b1d4-82be5ba8a646" />
@@ -112,7 +115,16 @@ These glasses are taken directly from Tyrell's head mesh from Resident Evil 3 Re
 > [!TIP]
 Use your Non-RT MDF file as a reference when converting to keep your materials identical. This also includes any material flags. You can directly transfer parameter values and texture paths from one MDF file to another.
 
-[finish section]
+When you're finished, it should look something like this:
+
+<img width="205" height="425" alt="REasy_CLRxVymwkx" src="https://github.com/user-attachments/assets/972007b5-30e0-419e-b4bf-07feabfad6f8" />
+
+Double check your texture paths to ensure that you don't have any typos. Having typos will cause infinite loading when we are preparing the mod for testing later.
+
+> [!IMPORTANT]
+If there are texture types that you don't have textures for. Import your MDF with the RE Mesh Editor and press the **N** key to reveal the sidebar, then select **Nullify Texture Bindings** for that material and export the file.
+
+If you need to find specific materials to import. Then you can move on to the next step.
 
 # Finding specific materials
 > [!NOTE]
@@ -122,47 +134,44 @@ If you need to find a specific material, you can use the **File Search** feature
 
 To find specific master material files, we can use REasy's PAK Browser tool. You can find this by opening REasy, clicking **Tools** at the top and then **PAK Browser**. This will open a separate window.
 
-[add screenshot]
-
 To be able to properly browse PAK files, we need the game's list that we want to find files for. The repository for Ekey's [REE.PAK.Tool](https://github.com/Ekey/REE.PAK.Tool) will usually always have the most updated list for an RE Engine game. You can access every list by clicking the big green **Code** button and clicking **Download ZIP**.
 
-[add screenshot]
+<img width="426" height="386" alt="msedge_dDSgrSt1J9" src="https://github.com/user-attachments/assets/e8b1241e-089e-4d97-81a1-0bc610fb8c95" />
 
 Once it's finished, open the zip file and then open the main folder to expose the **Projects** folder. This is the folder that contains lists required to browse RE Engine PAK files. Because we're converting a mod for the RT version of Resident Evil 2 Remake. We're going to find and extract **RE2_RT_STM_Release.list**. This guide won't go in depth about how these file names are structured. All you need to know is that **STM** stands for **Steam**.
 
 Once you have the RT list extracted. Click **Load .list...** inside the PAK Browser and then select **RE2_RT_STM_Release.list**.
 
-[add screenshot]
+<img width="163" height="72" alt="REasy_8oXv9IZaOw" src="https://github.com/user-attachments/assets/30360351-d1bc-478f-b23f-4fb69480d4fd" />
+<img width="612" height="34" alt="REasy_p2k0LhtaSB" src="https://github.com/user-attachments/assets/4550efca-5cb5-43e6-9b30-282efa717d2e" />
 
 Now we have to find and select the game's main PAK file. Click **Add PAK** inside of the PAK Browser and then find and select **re_chunk_000.pak** from the root directory of where Resident Evil 2 Remake is installed.
 
 Once you've done that, all that's left is to tick **Show only valid files**. This will ensure that the list is only reading files that are readily available from the added PAK file.
 
-[add screenshot]
+<img width="142" height="49" alt="REasy_mIcSPz2XLN" src="https://github.com/user-attachments/assets/29b84f20-96b2-4cfb-9ad9-82852baec479" />
 
 Now we are ready. Go ahead and find the **Filter** and type in the following: **mmtr**
 
-[add screenshot]
+<img width="902" height="632" alt="REasy_V1zFunnJcB" src="https://github.com/user-attachments/assets/afb0b256-573a-4796-9862-3f9df0e3a832" />
 
 This will find all of the available material shaders that are included within the game. Once you have found a shader that you want to use. You can open REE Content Editor.
 
 Once it's open, immediately head for the top and select: **Game > Configure games**
 
-[add screenshot]
+<img width="219" height="292" alt="ContentEditor App_3DzHqkxPR1" src="https://github.com/user-attachments/assets/b0d30f15-31a4-4a8d-892c-0ba299be83cd" />
 
 This will open a new window. Select the **Games** dropdown menu and then select **Resident Evil**. Find **Resident Evil 2 (RT)** and select it, this will open another dropdown menu.
 
-[add screenshot]
+<img width="1018" height="523" alt="ContentEditor App_gOZwn1lZZ3" src="https://github.com/user-attachments/assets/59e730ee-6def-463e-9055-738c812f4bdb" />
 
 All we need to do now is set the **Game Path** and **File List**. The game path needs to be set where Resident Evil 2 Remake is installed. We can also use the same file list that we just used for REasy for REE Content Editor too.
-
-[add screenshot]
 
 Once both are set, close REE Content Editor to apply the changes.
 
 Open REE Content Editor and find **Windows** at the top and click **File Search**. Make sure you select **MDF2** before typing in the Query and starting your file search. Select the **Search** button when you are ready. This will immediately form a list of materials that are in use of the material shader that you searched for.
 
-[add screenshot]
+<img width="1384" height="526" alt="ContentEditor App_u1plJdDzSo" src="https://github.com/user-attachments/assets/0be22787-1069-46c2-b46e-05aeb681caf3" />
 
 > [!NOTE]
 If the location path is too long, you may need to extend the **File Search** window to reveal the **Copy** and **Open** buttons.
@@ -178,7 +187,7 @@ Fluffy Mod Manager can automatically convert textures from Non-RT to the RT vers
 
 Converting textures is very, very simple and will be the fastest part of the conversion process.
 
-Open **Blender**, find your mod textures and drag and drop them into the 3D view. This will convert them back to .dds.
+Open **Blender**, find your mod textures and drag and drop them into the 3D view. This will convert them back to .dds. Video example [here](https://github.com/Havens-Night/REEngine-Modding-Documentation/wiki/Textures#blender).
 
 Press the **N** key to reveal the side panel and select **RE Mesh** to show the current Active Game.
 
@@ -193,7 +202,7 @@ If the game is crashing after testing your mod, convert your textures back to **
 # Preparing your converted mod
 Make a copy of your mod folder and rename it to have it separate from the Non-RT version. For this guide I will be naming my mod folder **Kendo Glasses (RT)**.
 
-[add screenshot]
+<img width="994" height="202" alt="explorer_OUlpC2S4Bw" src="https://github.com/user-attachments/assets/f9780805-eebc-4502-bb31-122e300e0ad8" />
 
 > [!IMPORTANT]
 The "**x64**" folder after the **natives** folder for Resident Evil 2 Remake was changed to "**stm**" for the RT version. This change has already been made for Resident Evil 3 Remake Non-RT and RT.
