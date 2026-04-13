@@ -209,4 +209,6 @@ The "**x64**" folder after the **natives** folder for Resident Evil 2 Remake was
 
 Find your converted mesh and updated materials and put them in your mod folder. Once that's done, open Fluffy Mod Manager to install our converted mod and then we are ready to test it.
 
-[add video]
+
+https://github.com/user-attachments/assets/56d19f56-372f-4571-b28c-925440e400de
+
