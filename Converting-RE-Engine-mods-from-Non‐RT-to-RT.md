@@ -157,9 +157,6 @@ Now we are ready. Go ahead and find the **Filter** and type in the following: **
 
 This will find all of the available material shaders that are included within the game. Once you have found a shader that you want to use. You can open REE Content Editor.
 
-> [!TIP]
-Always find an existing MDF file using a similar material in the game that you're wanting to convert to.
-
 Once it's open, immediately head for the top and select: **Game > Configure games**
 
 <img width="219" height="292" alt="ContentEditor App_3DzHqkxPR1" src="https://github.com/user-attachments/assets/b0d30f15-31a4-4a8d-892c-0ba299be83cd" />
@@ -175,6 +172,9 @@ Once both are set, close REE Content Editor to apply the changes.
 Open REE Content Editor and find **Windows** at the top and click **File Search**. Make sure you select **MDF2** before typing in the Query and starting your file search. Select the **Search** button when you are ready. This will immediately form a list of materials that are in use of the material shader that you searched for.
 
 <img width="1384" height="526" alt="ContentEditor App_u1plJdDzSo" src="https://github.com/user-attachments/assets/0be22787-1069-46c2-b46e-05aeb681caf3" />
+
+> [!TIP]
+Always find an existing MDF file using a similar material in the game that you're wanting to convert to.
 
 > [!NOTE]
 If the location path is too long, you may need to extend the **File Search** window to reveal the **Copy** and **Open** buttons.
