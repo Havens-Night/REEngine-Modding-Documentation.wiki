@@ -1,5 +1,3 @@
-**WIP guide**
-
 # Introduction
 > [!IMPORTANT]
 Please do not use this guide to convert mods that you didn't make without permission!
