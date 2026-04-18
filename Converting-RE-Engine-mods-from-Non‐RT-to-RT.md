@@ -57,9 +57,6 @@ Open Blender and import your mesh: **File > Import > RE Mesh Editor > RE Mesh**
 
 <img width="766" height="609" alt="blender_DqyuGbawCu" src="https://github.com/user-attachments/assets/078f61ae-bb74-4ebc-bb82-2f212c52b117" />
 
-> [!WARNING]
-Blender v5.1 imports meshes very slow. If you own Blender on Steam, downgrade Blender to v5.0.
-
 I will be converting my [Kendo Glasses](https://www.nexusmods.com/residentevil22019/mods/1618) mod that I made for the Non-RT version of Resident Evil 2 Remake as an example.
 
 <img width="976" height="729" alt="blender_sLSWJJ2ydw" src="https://github.com/user-attachments/assets/15af4a3c-6c2f-4958-9292-0bca45f5e51a" />
@@ -113,7 +110,7 @@ These glasses are taken directly from Tyrell's head mesh from Resident Evil 3 Re
 > [!TIP]
 Use your Non-RT MDF file as a reference when converting to keep your materials identical. This also includes any material flags. You can directly transfer parameter values and texture paths from one MDF file to another.
 
-Both Ada and Ben are characters that wear glasses too. So we can take their glass materials and use them for the transparent parts.
+Both Ada and Ben are characters that wear glasses too. So we can take their glass materials and use them for the lens.
 
 When you're finished, it should look something like this:
 
@@ -122,7 +119,7 @@ When you're finished, it should look something like this:
 Double check your texture paths to ensure that you don't have any typos. Having typos will cause infinite loading when we are preparing the mod for testing later.
 
 > [!IMPORTANT]
-If there are texture types that you don't have textures for. Import your MDF with the RE Mesh Editor and press the **N** key to reveal the sidebar, then select **Nullify Texture Bindings** for that material and export the file.
+If there are texture types that you don't have textures for. Import your MDF with the RE Mesh Editor and press the **N** key to reveal the sidebar, then select a material and then select **Nullify Texture Bindings** for that material. Export the file when you're finished.
 
 If you need to find specific materials to import. Then you can move on to the next step.
 
