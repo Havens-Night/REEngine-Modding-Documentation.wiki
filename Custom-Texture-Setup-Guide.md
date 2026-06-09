@@ -48,7 +48,7 @@ Your ALBM texture may look "invisible" outside of Photoshop.
 
 # NRMR:
 
-Most Normal maps will already be setup with the Red and Green channels already in use, the only difference is the Blue channel is unused and Roughness goes inside the Alpha channel.
+Most Normal maps will already be setup with the Red and Green channels in use, the only difference is the Blue channel is unused and Roughness goes inside the Alpha channel.
 
 If the Blue channel already appears white then you can leave it.
 
