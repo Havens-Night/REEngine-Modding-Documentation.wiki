@@ -14,8 +14,6 @@ Texture types that will be covered:
 > [!IMPORTANT]
 > The PBR breakdown of these texture types can be found [here](https://github.com/Havens-Night/REEngine-Modding-Documentation/wiki/Custom-Model-Importing-Guide#pbr-materials-introduction).
 
---
-
 # ALBM/ALBD:
 
 All three Red, Green and Blue channels should contain only the color. For the Alpha channel, put your metal map here if your custom model includes one. If you're making an ALBD texture, you will need to invert the metal map. If your texture(s) have no Alpha channel then you will need to add one.
