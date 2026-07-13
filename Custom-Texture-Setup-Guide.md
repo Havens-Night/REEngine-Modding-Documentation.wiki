@@ -57,13 +57,13 @@ If the Blue channel already appears white then you can leave it.
 
 # ATOS/ATOC/ACOT:
 
-If your custom model includes an Ambient Occlusion map, put it in the Blue channel. For transparency, put the Alpha map in the Red channel. You will need to enable **BaseAlphaTestEnable** material flag in your MDF to enable transparency. All remaining unused channels should be left completely white.
+If your custom model includes an Ambient Occlusion map, put it in the Blue channel. For transparency, put the Alpha Transparency map in the Red channel. You will need to enable **BaseAlphaTestEnable** material flag in your MDF to enable transparency and make sure the material you're using supports it. All remaining unused channels should be left completely white.
 
 ATOS/ATOC/ACOT (Ambient Occlusion):
 
 <img width="297" height="244" alt="Photoshop_ssijsrjYOV" src="https://github.com/user-attachments/assets/e1729d71-7cd8-4cbb-bdbf-bab793e18a2e" />
 
 
-ATOS/ATOC/ACOT (Alpha):
+ATOS/ATOC/ACOT (Alpha Transparency):
 
 <img width="299" height="252" alt="Photoshop_N03zQ8lHB8" src="https://github.com/user-attachments/assets/06312a33-4ad5-43b3-afef-743838156726" />
