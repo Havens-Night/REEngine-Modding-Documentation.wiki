@@ -6,7 +6,7 @@ Texture types that will be covered:
 
 - ALBM/ALBD
 - NRMR
-- ATOS/ATOC/ACOT
+- ATOS/ATOC/ACOT/ATOD
 
 > [!IMPORTANT]
 > The PBR breakdown of these texture types can be found [here](https://github.com/Havens-Night/REEngine-Modding-Documentation/wiki/Custom-Model-Importing-Guide#pbr-materials-introduction).
@@ -56,15 +56,15 @@ If the Blue channel already appears white then you can leave it.
 <img width="297" height="241" alt="Photoshop_LVzcntcu9L" src="https://github.com/user-attachments/assets/aca59783-8268-407c-b564-692674f1a1cb" />
 
 
-# ATOS/ATOC/ACOT:
+# ATOS/ATOC/ACOT/ATOD:
 
 If your custom model includes an Ambient Occlusion map, put it in the Blue channel. For transparency, put the Alpha Transparency map in the Red channel. You will need to enable **BaseAlphaTestEnable** material flag in your MDF to enable transparency and make sure the material you're using supports it. All remaining unused channels should be left completely white.
 
-ATOS/ATOC/ACOT (Ambient Occlusion):
+ATOS/ATOC/ACOT/ATOD (Ambient Occlusion):
 
 <img width="297" height="244" alt="Photoshop_ssijsrjYOV" src="https://github.com/user-attachments/assets/e1729d71-7cd8-4cbb-bdbf-bab793e18a2e" />
 
 
-ATOS/ATOC/ACOT (Alpha Transparency):
+ATOS/ATOC/ACOT/ATOD (Alpha Transparency):
 
 <img width="299" height="252" alt="Photoshop_N03zQ8lHB8" src="https://github.com/user-attachments/assets/06312a33-4ad5-43b3-afef-743838156726" />
