@@ -182,7 +182,7 @@ Click **Import / Export** and then select **Tex Version** and change it to **RE2
 A popup window will appear. Click **Save**.
 
 > [!WARNING]
-If the game is crashing after testing your mod, convert your textures back to **.dds** and save them in Targa (**.tga**) instead and then convert them back to **.tex**.
+If the game is crashing after testing your mod, save your texture(s) in Targa (**.tga**) instead of **.dds** and then convert them back to **.tex**.
 
 # Preparing your converted mod
 Make a copy of your mod folder and rename it to have it separate from the Non-RT version. For this guide I will be naming my mod folder **Kendo Glasses (RT)**.
