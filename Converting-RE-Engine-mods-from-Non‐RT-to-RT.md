@@ -1,11 +1,10 @@
+[10/27/2026] **Updated since the RE Mesh Editor addon for Blender is now deprecated**
+
 # Introduction
 > [!IMPORTANT]
 Please do not use this guide to convert mods that you didn't make without permission!
 
 This guide will cover how to convert your RE Engine mod(s) from Non-RT (Non-Ray Tracing) to the RT (Ray Tracing) versions. This method will mainly pertain to both Resident Evil 2 Remake and Resident Evil 3 Remake as these are older games that have completely new builds to distribute the Ray Tracing update. This process can also be applied vice versa (RT to Non-RT).
-
-> [!NOTE]
-Resident Evil 7 biohazard Non-RT is not supported by majority of the available modding tools and is excluded from the Non-RT to RT conversion process.
 
 More info regarding the Ray Tracing update can be found here: https://www.residentevil.com/7-re2-re3/en-us/
 
@@ -39,10 +38,8 @@ File types that will be covered:
 
 For more info on these files types, please visit this [page](https://github.com/Havens-Night/REEngine-Modding-Documentation/wiki/Custom-Model-Importing-Guide#introduction).
 
-Tools that I personally use and recommend:
-- [Blender](https://www.blender.org/) (also on [Steam](https://store.steampowered.com/app/365670/Blender/))
+Tools that will be covered and used in this guide:
 - [REasy](https://github.com/seifhassine/REasy)
-- [RE Mesh Editor](https://github.com/NSACloud/RE-Mesh-Editor)
 - [REE Content Editor](https://github.com/kagenocookie/REE-Content-Editor)
 
 Once you've downloaded and installed the following tools, we are ready to get started.
@@ -53,23 +50,19 @@ Because we're converting an existing mod, this guide will assume that you are ei
 > [!NOTE]
 Resident Evil 2 Remake and Resident Evil 3 Remake share bone names for their armatures.
 
-Open Blender and import your mesh: **File > Import > RE Mesh Editor > RE Mesh**
+Open **REE Content Editor** and either drag your mesh into the app or open it directly from **File > Open**.
 
-<img width="766" height="609" alt="blender_DqyuGbawCu" src="https://github.com/user-attachments/assets/078f61ae-bb74-4ebc-bb82-2f212c52b117" />
+<img width="374" height="287" alt="ContentEditor App_gPXfTVSJB1" src="https://github.com/user-attachments/assets/1386c381-ef91-434d-b2b7-0f8f6db993fa" />
 
 I will be converting my [Kendo Glasses](https://www.nexusmods.com/residentevil22019/mods/1618) mod that I made for the Non-RT version of Resident Evil 2 Remake as an example.
 
-<img width="976" height="729" alt="blender_sLSWJJ2ydw" src="https://github.com/user-attachments/assets/15af4a3c-6c2f-4958-9292-0bca45f5e51a" />
+<img width="1440" height="764" alt="ContentEditor App_OM6GyVKWTX" src="https://github.com/user-attachments/assets/368a9cd5-c228-41d4-b7f5-9fe4e1c2b46e" />
 
-Now that the model is imported. We're going to immediately export it: **File > Export > RE Mesh Editor > RE Mesh**
+Now that the model is imported. We're going to immediately convert it: **Convert > Mesh Version > RE2/3 RT** (**RE7** for **Non-RT** and **RE7RT** for **RT**)
 
-<img width="774" height="615" alt="blender_708VqmiKbB" src="https://github.com/user-attachments/assets/a221b10b-3a2a-4535-915e-8fde0fc5d6d2" />
+<img width="559" height="174" alt="ContentEditor App_iyFnV6gqgW" src="https://github.com/user-attachments/assets/c6ca863d-5171-4831-a314-65ff271e178e" />
 
-In the **Blender File View**, click the **Mesh Version** dropdown menu and select "**Resident Evil 2 / 3 Ray Tracing**" and then **Export RE Mesh**.
-
-<img width="1062" height="632" alt="blender_QvnudkLfcj" src="https://github.com/user-attachments/assets/c4e7b6f8-ef1a-43bd-be93-ba9486e37a68" />
-
-A console window will appear for a brief moment while it begins to export your mesh to the new version. Once it's finished, your mesh has been successfully converted to the Ray Tracing version.
+Once selected, click the **convert button** next to the mesh version dropdown menu. A popup window will appear. Simply click **Save** with your desired path.
 
 # Converting your materials
 As of right now, materials in RE Engine are game specific and are exclusive to the games that use them. Which means that you cannot just convert an MDF file from one game to another and expect it to work right out of the gate. The material shaders more than likely won't exist and it will also introduce issues that I will get to in a bit.
@@ -90,10 +83,8 @@ Avoid converting MDF files for another game even if they share material shader n
 
 Not being able to convert materials isn't an issue. You will just need to find and extract the same materials you used for the Non-RT version but now from the RT version.
 
-If you need to extract the RT version files before continuing, visit this [page](https://github.com/Havens-Night/REEngine-Modding-Documentation/wiki/Extracting-Game-Files).
-
-> [!NOTE]
-If you don't have the disk space to extract game files, you can use REasy's PAK Browser to only extract files that you need.
+> [!TIP]
+You can use **REasy**'s PAK Browser or **REE Content Editor**'s PAK File Browser to only extract files that you need.
 
 Since my mod makes changes to Kendo's head mesh. We can simply find the RT version of that material at: **natives\STM\sectionroot\character\player\pl5000\pl5050\pl5050.mdf2**
 
@@ -116,10 +107,8 @@ When you're finished, it should look something like this:
 
 <img width="205" height="425" alt="REasy_CLRxVymwkx" src="https://github.com/user-attachments/assets/972007b5-30e0-419e-b4bf-07feabfad6f8" />
 
+> [!WARNING]
 Double check your texture paths to ensure that you don't have any typos. Having typos will cause infinite loading when we are preparing the mod for testing later.
-
-> [!IMPORTANT]
-If there are texture types that you don't have textures for. Import your MDF with the RE Mesh Editor and press the **N** key to reveal the sidebar, then select a material and then select **Nullify Texture Bindings** for that material. Export the file when you're finished.
 
 If you need to find specific materials to import. Then you can move on to the next step.
 
@@ -162,9 +151,9 @@ This will open a new window. Select the **Games** dropdown menu and then select 
 
 <img width="1018" height="523" alt="ContentEditor App_gOZwn1lZZ3" src="https://github.com/user-attachments/assets/59e730ee-6def-463e-9055-738c812f4bdb" />
 
-All we need to do now is set the **Game Path** and **File List**. The game path needs to be set where Resident Evil 2 Remake is installed. We can also use the same file list that we just used for REasy for REE Content Editor too.
+All we need to do now is set the **Game Path**. The game path needs to be set where Resident Evil 2 Remake is installed. We can also use the same file list that we just used for REasy for REE Content Editor too.
 
-Once both are set, close REE Content Editor to apply the changes.
+Once that's set, close REE Content Editor to apply the changes.
 
 Open REE Content Editor and find **Windows** at the top and click **File Search**. Make sure you select **MDF2** before typing in the Query and starting your file search. Select the **Search** button when you are ready. This will immediately form a list of materials that are in use of the material shader that you searched for.
 
@@ -184,14 +173,13 @@ Fluffy Mod Manager can automatically convert textures from Non-RT to the RT vers
 
 Converting textures is very, very simple and will be the fastest part of the conversion process.
 
-Open **Blender**, find your mod textures and drag and drop them into the 3D view. This will convert them back to .dds. Video example [here](https://github.com/Havens-Night/REEngine-Modding-Documentation/wiki/Textures#blender).
+Open **REE Content Editor** and drag your texture(s) into the app or directly from **File > Open**.
 
-Press the **N** key to reveal the side panel and select **RE Mesh** to show the current Active Game.
+Click **Import / Export** and then select **Tex Version** and change it to **RE2/3 RT** and then **Convert**. (**RE7** for **Non-RT** and **RE7RT** for **RT**)
 
-> [!NOTE]
-**Active Game** does not need set when converting **.tex** to **.dds**. **Only** when converting **.dds** to **.tex**.
+<img width="714" height="299" alt="ContentEditor App_aGBAuvvUDS" src="https://github.com/user-attachments/assets/109ca560-8ab3-45ae-9747-fef55e6714f1" />
 
-Once converted back to .dds, change **Active Game** to **Resident Evil 2 Ray Tracing** and drag and drop them into the 3D view again and select **Convert Image/RE Tex Files** when prompted. Make sure to move the converted textures to your mod folder if they haven't been already.
+A popup window will appear. Click **Save**.
 
 > [!WARNING]
 If the game is crashing after testing your mod, convert your textures back to **.dds** and save them in Targa (**.tga**) instead and then convert them back to **.tex**.
